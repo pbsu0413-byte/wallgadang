@@ -1,0 +1,730 @@
+{
+  "title": "13F 분기 공시 변화 상위 흐름 요약 멀티전략·퀀트 제외 (액티브·기타 14곳)",
+  "selection_rule": "기존 보유 종목(NEW_TO_POOL·NEW_TO_VIEW 제외) 중 순변화((신규+증가) - 감소) 내림차순 -> 보유 기관 수 내림차순 -> CUSIP 오름차순 기준 상위 15개 항목 선정 (NOT_IN_LATEST_REPORT는 순변화에서 차감하지 않고 별도 집계)",
+  "new_to_pool_selection_rule": "이번 분기 13F 풀에 처음 나타난 CUSIP(NEW_TO_POOL) 중 풀 보유 기관 수 내림차순 -> 순변화 내림차순 -> CUSIP 오름차순 기준 상위 15개 별도 선정",
+  "new_to_pool_reason_note": "원인 미확인 — 신규 상장·분사·지주회사 재편·식별자 변경 등으로 처음 나타날 수 있으며 매수 결정과 무관할 수 있습니다.",
+  "comparable_managers_denominator": 14,
+  "unsubmitted_managers": [
+    "SCION ASSET MANAGEMENT, LLC"
+  ],
+  "total_universe_stocks_evaluated": 1679,
+  "excluded_flagged_stocks_count": 5,
+  "flagged_exclusion_reasons": {
+    "CUSIP_SET_REPLACED": 5
+  },
+  "tied_stocks_outside_cut_count": 5,
+  "tied_stocks_outside_cut_cusips": [
+    "71377A103",
+    "75524B104",
+    "76155X100",
+    "934423104",
+    "N97284108"
+  ],
+  "top_items": [
+    {
+      "cusip": "458140100",
+      "name_of_issuer": "Intel Corporation",
+      "title_of_class": "COM",
+      "net_flow_description": "14곳 중 증가 5곳 (신규 3, 증가 2), 감소 0곳, 이번 보고서 미포함 1곳",
+      "net_change_score": 5,
+      "current_holders_count": "14곳 중 5곳 보유",
+      "total_active_holders": 5,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 1
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "BRIDGEWATER ASSOCIATES, LP",
+        "COATUE MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "institutions_increased": [
+        "BAILLIE GIFFORD & CO",
+        "TIGER GLOBAL MANAGEMENT LLC"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [
+        "DUQUESNE FAMILY OFFICE LLC"
+      ],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0000919574-26-005427",
+        "0000919574-26-005478",
+        "0001088875-26-000057",
+        "0001350694-26-000003",
+        "0001536411-26-000004"
+      ],
+      "rank": 1,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "1위"
+    },
+    {
+      "cusip": "02079K305",
+      "name_of_issuer": "Alphabet Inc Class A",
+      "title_of_class": "CAP STK CL A",
+      "net_flow_description": "14곳 중 증가 6곳 (신규 1, 증가 5), 감소 2곳, 이번 보고서 미포함 2곳",
+      "net_change_score": 4,
+      "current_holders_count": "14곳 중 7곳 보유",
+      "total_active_holders": 7,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 6,
+          "decreased": 1,
+          "not_in_report": 2
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 1,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "DUQUESNE FAMILY OFFICE LLC"
+      ],
+      "institutions_increased": [
+        "BAILLIE GIFFORD & CO",
+        "BERKSHIRE HATHAWAY INC",
+        "COATUE MANAGEMENT LLC",
+        "LONE PINE CAPITAL LLC",
+        "THIRD POINT LLC"
+      ],
+      "institutions_decreased": [
+        "BRIDGEWATER ASSOCIATES, LP",
+        "TIGER GLOBAL MANAGEMENT LLC"
+      ],
+      "institutions_not_in_report": [
+        "PERSHING SQUARE CAPITAL MANAGEMENT, L.P.",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0000919574-26-005427",
+        "0000919574-26-005478",
+        "0000919574-26-005485",
+        "0001040273-26-000003",
+        "0001088875-26-000057",
+        "0001103804-26-000004",
+        "0001172661-26-002336",
+        "0001193125-26-352200",
+        "0001350694-26-000003",
+        "0001536411-26-000006"
+      ],
+      "rank": 2,
+      "tied_count": 4,
+      "shown_tied_count": 4,
+      "rank_label": "순변화 +4 (공동 2위, 총 4개 중 4개 표시)"
+    },
+    {
+      "cusip": "92826C839",
+      "name_of_issuer": "VISA INC",
+      "title_of_class": "COM CL A",
+      "net_flow_description": "14곳 중 증가 4곳 (신규 2, 증가 2), 감소 0곳, 이번 보고서 미포함 1곳",
+      "net_change_score": 4,
+      "current_holders_count": "14곳 중 5곳 보유",
+      "total_active_holders": 5,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 3,
+          "decreased": 0,
+          "not_in_report": 1
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "PERSHING SQUARE CAPITAL MANAGEMENT, L.P.",
+        "TIGER GLOBAL MANAGEMENT LLC"
+      ],
+      "institutions_increased": [
+        "BRIDGEWATER ASSOCIATES, LP",
+        "LONE PINE CAPITAL LLC"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [
+        "COATUE MANAGEMENT LLC"
+      ],
+      "source_accessions": [
+        "0000919574-26-003501",
+        "0000919574-26-005427",
+        "0000919574-26-005485",
+        "0001103804-26-000006",
+        "0001172661-26-003790",
+        "0001350694-26-000003"
+      ],
+      "rank": 2,
+      "tied_count": 4,
+      "shown_tied_count": 4,
+      "rank_label": "순변화 +4 (공동 2위, 총 4개 중 4개 표시)"
+    },
+    {
+      "cusip": "G25508105",
+      "name_of_issuer": "CRH PLC",
+      "title_of_class": "ORD",
+      "net_flow_description": "14곳 중 증가 4곳 (신규 0, 증가 4), 감소 0곳, 이번 보고서 미포함 0곳",
+      "net_change_score": 4,
+      "current_holders_count": "14곳 중 5곳 보유",
+      "total_active_holders": 5,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 3,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [],
+      "institutions_increased": [
+        "BAILLIE GIFFORD & CO",
+        "BRIDGEWATER ASSOCIATES, LP",
+        "DUQUESNE FAMILY OFFICE LLC",
+        "THIRD POINT LLC"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0001040273-26-000003",
+        "0001088875-26-000057",
+        "0001350694-26-000003",
+        "0001536411-26-000006"
+      ],
+      "rank": 2,
+      "tied_count": 4,
+      "shown_tied_count": 4,
+      "rank_label": "순변화 +4 (공동 2위, 총 4개 중 4개 표시)"
+    },
+    {
+      "cusip": "146869102",
+      "name_of_issuer": "CARVANA CO",
+      "title_of_class": "CL A",
+      "net_flow_description": "14곳 중 증가 4곳 (신규 1, 증가 3), 감소 0곳, 이번 보고서 미포함 0곳",
+      "net_change_score": 4,
+      "current_holders_count": "14곳 중 4곳 보유",
+      "total_active_holders": 4,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "DUQUESNE FAMILY OFFICE LLC"
+      ],
+      "institutions_increased": [
+        "COATUE MANAGEMENT LLC",
+        "LONE PINE CAPITAL LLC",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000919574-26-005478",
+        "0000919574-26-005485",
+        "0001103804-26-000006",
+        "0001536411-26-000006"
+      ],
+      "rank": 2,
+      "tied_count": 4,
+      "shown_tied_count": 4,
+      "rank_label": "순변화 +4 (공동 2위, 총 4개 중 4개 표시)"
+    }
+  ],
+  "new_to_pool_tied_outside_cut_count": 21,
+  "new_to_pool_tied_outside_cut_cusips": [
+    "28256A109",
+    "314352105",
+    "420201105",
+    "423494103",
+    "43849R105",
+    "482931102",
+    "485925101",
+    "486917107",
+    "53229X101",
+    "533714101",
+    "55658T105",
+    "698955101",
+    "71531T105",
+    "71531U102",
+    "75381A108",
+    "86800U500",
+    "884903881",
+    "98585C100",
+    "G3303U112",
+    "G9723Y105",
+    "N52A8C105"
+  ],
+  "new_to_pool_items": [
+    {
+      "cusip": "84615Q103",
+      "name_of_issuer": "Space Exploration Technologies Corp",
+      "title_of_class": "CLASS A COM STK",
+      "net_flow_description": "14곳 중 증가 7곳 (신규 7, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 7,
+      "current_holders_count": "14곳 중 7곳 보유",
+      "total_active_holders": 7,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 6,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "APPALOOSA LP",
+        "BAILLIE GIFFORD & CO",
+        "BRIDGEWATER ASSOCIATES, LP",
+        "COATUE MANAGEMENT LLC",
+        "THIRD POINT LLC",
+        "TIGER GLOBAL MANAGEMENT LLC",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000919574-26-005427",
+        "0000919574-26-005478",
+        "0001040273-26-000003",
+        "0001088875-26-000057",
+        "0001103804-26-000006",
+        "0001350694-26-000003",
+        "0001656456-26-000003"
+      ],
+      "rank": 1,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "1위"
+    },
+    {
+      "cusip": "15675D103",
+      "name_of_issuer": "CEREBRAS SYSTEMS INC",
+      "title_of_class": "COM CL A",
+      "net_flow_description": "14곳 중 증가 4곳 (신규 4, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 4,
+      "current_holders_count": "14곳 중 4곳 보유",
+      "total_active_holders": 4,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "BAILLIE GIFFORD & CO",
+        "COATUE MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TIGER GLOBAL MANAGEMENT LLC"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0000919574-26-005427",
+        "0000919574-26-005478",
+        "0001088875-26-000057"
+      ],
+      "rank": 2,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "2위"
+    },
+    {
+      "cusip": "02079K602",
+      "name_of_issuer": "ALPHABET INC",
+      "title_of_class": "DEP SHS RP1/20 B",
+      "net_flow_description": "14곳 중 증가 2곳 (신규 2, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 2,
+      "current_holders_count": "14곳 중 2곳 보유",
+      "total_active_holders": 2,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 2,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "SOROS FUND MANAGEMENT LLC",
+        "THIRD POINT LLC"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0001040273-26-000003"
+      ],
+      "rank": 3,
+      "tied_count": 8,
+      "shown_tied_count": 8,
+      "rank_label": "공동 3위 (총 8개 중 8개 표시)",
+      "soft_similar_prev_cusip": {
+        "old_cusip": "02079K305",
+        "old_name": "ALPHABET INC",
+        "institutions_count": 2,
+        "candidates": [
+          {
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "prev_holders_count": 10,
+            "institutions_count": 2,
+            "details": [
+              {
+                "institution": "SOROS FUND MANAGEMENT LLC",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 573929.0,
+                "new_shares": 1200000.0,
+                "ratio": 2.0909,
+                "similarity": 1.0
+              },
+              {
+                "institution": "THIRD POINT LLC",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 175000.0,
+                "new_shares": 200000.0,
+                "ratio": 1.1429,
+                "similarity": 1.0
+              }
+            ]
+          }
+        ],
+        "note": "이름이 비슷한 이전 분기 CUSIP(02079K305)을 같은 기관 2곳이 보유했습니다 (이전 10곳 중 2곳 · CAP STK CL A, 식별자 변경·재편 가능, 원인 미확인)",
+        "details": [
+          {
+            "institution": "SOROS FUND MANAGEMENT LLC",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 573929.0,
+            "new_shares": 1200000.0,
+            "ratio": 2.0909,
+            "similarity": 1.0
+          },
+          {
+            "institution": "THIRD POINT LLC",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 175000.0,
+            "new_shares": 200000.0,
+            "ratio": 1.1429,
+            "similarity": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "cusip": "05348Y105",
+      "name_of_issuer": "AVALYN PHARMACEUTICALS INC",
+      "title_of_class": "COM SHS",
+      "net_flow_description": "14곳 중 증가 2곳 (신규 2, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 2,
+      "current_holders_count": "14곳 중 2곳 보유",
+      "total_active_holders": 2,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 2,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "BAKER BROS. ADVISORS LP",
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0001104659-26-097191"
+      ],
+      "rank": 3,
+      "tied_count": 8,
+      "shown_tied_count": 8,
+      "rank_label": "공동 3위 (총 8개 중 8개 표시)"
+    },
+    {
+      "cusip": "296013105",
+      "name_of_issuer": "EROCK INC",
+      "title_of_class": "CL A COM",
+      "net_flow_description": "14곳 중 증가 2곳 (신규 2, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 2,
+      "current_holders_count": "14곳 중 2곳 보유",
+      "total_active_holders": 2,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 2,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "SOROS FUND MANAGEMENT LLC",
+        "THIRD POINT LLC"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0001040273-26-000003"
+      ],
+      "rank": 3,
+      "tied_count": 8,
+      "shown_tied_count": 8,
+      "rank_label": "공동 3위 (총 8개 중 8개 표시)"
+    }
+  ],
+  "new_to_view_tied_outside_cut_count": 0,
+  "new_to_view_tied_outside_cut_cusips": [],
+  "new_to_view_items": [],
+  "cusip_change_suspect_items": [
+    {
+      "cusip": "143658300",
+      "name_of_issuer": "CARNIVAL CORP",
+      "title_of_class": "COMMON STOCK",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 0,
+      "institutions_new": [],
+      "institutions_not_in_report": [
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "old_cusip": "143658300",
+      "new_cusip": "G2004J103",
+      "prev_holders_count": 7,
+      "overlap_institutions": 7,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "26614N102",
+      "name_of_issuer": "DUPONT DE NEMOURS INC",
+      "title_of_class": "COM",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 0,
+      "institutions_new": [],
+      "institutions_not_in_report": [
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "old_cusip": "26614N102",
+      "new_cusip": "26614N201",
+      "prev_holders_count": 6,
+      "overlap_institutions": 5,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "438516106",
+      "name_of_issuer": "HONEYWELL INTL INC",
+      "title_of_class": "COM",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 0,
+      "institutions_new": [],
+      "institutions_not_in_report": [
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "old_cusip": "438516106",
+      "new_cusip": "438516205",
+      "prev_holders_count": 7,
+      "overlap_institutions": 6,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "438516205",
+      "name_of_issuer": "HONEYWELL INTL INC",
+      "title_of_class": "COM",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 1,
+      "institutions_new": [
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "institutions_not_in_report": [],
+      "old_cusip": "438516106",
+      "new_cusip": "438516205",
+      "prev_holders_count": 7,
+      "overlap_institutions": 6,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "G2004J103",
+      "name_of_issuer": "CARNIVAL CORP LTD",
+      "title_of_class": "COMMON SHARES",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 1,
+      "institutions_new": [
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_not_in_report": [],
+      "old_cusip": "143658300",
+      "new_cusip": "G2004J103",
+      "prev_holders_count": 7,
+      "overlap_institutions": 7,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    }
+  ],
+  "limitations_and_disclaimers": [
+    "본 요약의 비교 대상 기관 수는 총 14곳입니다.",
+    "13F 공시는 분기 종료 후 최대 45일의 시차가 있어 현재 보유 상황과 다를 수 있습니다.",
+    "주식 수 변동에는 단순 매매 외에도 포트폴리오 리밸런싱, 유상증자, 전환권 행사 등이 포함될 수 있습니다.",
+    "보유 종료, 보고 기준 미달, 식별자 변경 등 여러 이유로 이번 보고서에 없을 수 있습니다."
+  ],
+  "period_of_report": "2026-06-30",
+  "collected_at_kst": "2026-11-24 09:52:26 KST",
+  "collected_at_et": "2026-11-23 19:52:26 ET",
+  "nt_only_managers": [],
+  "nt_only_details": {},
+  "nt_only_count": 0,
+  "data_error_managers": [],
+  "data_error_count": 0,
+  "unsubmitted_count": 1,
+  "submitted_hr_count": 20,
+  "amendment_notes": [
+    "CITADEL ADVISORS LLC: 정정본(전체 대체형, 2026-09-02 제출) 반영",
+    "PERSHING SQUARE CAPITAL MANAGEMENT, L.P.: 정정본(신규 보유 추가형, 2026-11-16 제출) 반영"
+  ]
+}

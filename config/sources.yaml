@@ -1,0 +1,39 @@
+version: "1.0.0"
+description: "종목별 공개 출처(공식 공시, 보도 등) 매핑 설정 - 사람 승인 필수 (human verification required)"
+
+# 출처 칸 엄격 필드 규칙:
+# - cusip: 종목 CUSIP
+# - issuer_name: 발행사명
+# - claim: 객관적 공개 사실 1~2문장 (직접 인용/이유 추정 금지)
+# - publisher: 출처 기관/언론사/공시처
+# - source_url: 공식 문서/공시 URL
+# - publication_date: 발행일 (YYYY-MM-DD)
+# - verified_date: 확인일 (YYYY-MM-DD)
+# - verified_by: 확인자 (사람 실명/아이디)
+# - status: 'approved'만 카드에 렌더링되며, 'draft'이거나 위 필수 필드가 비어 있으면 렌더링 차단
+
+sources:
+  "934423104":  # WARNER BROS DISCOVERY INC
+    cusip: "934423104"
+    issuer_name: "WARNER BROS DISCOVERY INC"
+    claim: "2026년 2분기 중 Paramount-Skydance 합병 매각 합의 발표 및 2026Q2 10-Q 분기보고서 제출 사실이 공시되었습니다."
+    publisher: "SEC EDGAR / Warner Bros. Discovery 10-Q"
+    source_url: "https://www.sec.gov/edgar/browse/?CIK=0001433642"
+    publication_date: "2026-08-07"
+    verified_date: "2026-11-12"
+    verified_by: ""  # 사람 검토자 확인 전까지 공란 유지
+    status: "draft"  # 사람 검토자가 승인하기 전까지는 반드시 draft 상태 유지
+
+  "M8769Q102":  # TEVA PHARMACEUTICAL INDS LTD (사람이 회사 공시 확인 후 직접 작성·승인)
+    cusip: "M8769Q102"
+    issuer_name: "TEVA PHARMACEUTICAL INDS LTD"
+    claim: ""
+    publisher: ""
+    source_url: ""
+    publication_date: ""
+    verified_date: ""
+    verified_by: ""
+    status: "draft"
+
+default_fallback:
+  fixed_notice: "13F에는 변화의 이유가 없습니다."

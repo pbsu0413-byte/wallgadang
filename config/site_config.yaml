@@ -1,0 +1,110 @@
+site:
+  title: "월가당"
+  subtitle: "유나·세라·루아·하나가 전하는 미국 기관·내부자 지분 변동 소식"
+  base_url: "https://stsecbriefing43757.z11.web.core.windows.net"
+  contact_email: ""
+  usd_krw_rate: 1400
+  output_dir: "site"
+  is_staging: false
+  allow_indexing: false
+
+header:
+  report_period: "2026Q2 (2026-06-30 기준)"
+  submitted_count: 20
+  total_institutions: 21
+  unsubmitted_managers:
+    - "SCION ASSET MANAGEMENT, LLC"
+  institutions_link: "about.html#institutions"
+  scope_notice: "추적 대상 21곳의 Form 4 공시(임원·이사·10% 초과 보유자)만 반영하며, 13F 분기 공시 기준 전체 시장의 공통 흐름을 대변하지 않습니다. 13D/13G 수집은 보류 중입니다."
+  non_advice_notice: "본 사이트의 모든 정보는 SEC EDGAR 공식 공시 사실 요약이며, 특정 종목에 대한 투자 권유·매수·매도 추천이나 주가·수익률 예측이 아닙니다."
+  ai_notice: "크루 안내 문구는 공시 원문 기반 고정 템플릿으로 자동 생성·검증되었습니다."
+
+sorting:
+  neutral_13f_label: "증가 기관 수에서 감소 기관 수를 뺀 값이 큰 순"
+  forbidden_sort_labels:
+    - "인기"
+    - "핫"
+    - "추천"
+    - "매수 1위"
+    - "유망"
+
+ad_slots:
+  enabled: false
+  cookie_notice_enabled: false
+  cookie_notice_text: "광고 및 통계 쿠키 사용 안내: 본 사이트는 서비스 개선 및 광고 제공 시 쿠키를 사용할 수 있습니다. (활성화 전 정책 확인 필요)"
+  ads_txt_content: "# AdSense publisher ID pending policy review\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n"
+  no_ads_between_fact_and_source: true
+  slots:
+    - id: "home_footer"
+      position: "page_bottom"
+      description: "홈 하단 광고 슬롯 (기본 비활성)"
+    - id: "list_bottom"
+      position: "after_cards"
+      description: "목록 최하단 광고 슬롯 (Fact 블록과 원문 링크 사이 배치 금지)"
+
+ops:
+  stale_threshold_hours: 72
+  exit_nonzero_on_sec_failure: true
+  skipped_consecutive_error_threshold: 3
+  prompt_version: "phase17-v1.0"
+  lock_file: "data/ops/pipeline.lock"
+  manifest_file: "site/manifest.json"
+  sync_min_file_ratio: 0.5
+  sync_min_file_count: 5
+  sync_dry_run: true
+  backup_dir: "data/ops/site_backup"
+  alert_log_file: "data/ops/operator_alerts.jsonl"
+
+validation:
+  # 허용 오차 변경 이력: 12단계(abs $10 / rel 1ppm) -> 25단계(abs $1,000 / rel 0.01%) -> 29단계(보고 단위×5, 상대 오차 제거)
+  report_unit_abs_tolerance: 5.0
+  value_abs_tolerance_usd: 5.0
+  value_rel_tolerance_pct: 0.0
+  unit_ratio_low_threshold: 0.002
+  unit_ratio_high_threshold: 500.0
+  unit_min_shared_cusips: 3
+  migration_ratio_rel_tolerance: 0.05
+  migration_min_institutions: 3
+  migration_min_name_similarity: 0.80
+  soft_name_similarity_threshold: 0.70
+  soft_min_institutions: 2
+  set_replacement_min_prev_holders: 3
+  set_replacement_min_overlap_ratio: 0.80
+  set_replacement_min_name_similarity: 0.80
+  set_replacement_allow_adr_common: true
+  generic_industry_words:
+    - PHARMACEUTICAL
+    - PHARMACEUTICALS
+    - HOLDINGS
+    - HLDGS
+    - GROUP
+    - GRP
+    - TECHNOLOGIES
+    - TECH
+    - ENERGY
+    - INTL
+    - INTERNATIONAL
+    - FINL
+    - FINANCIAL
+    - SYSTEMS
+    - SYS
+    - SOLUTIONS
+    - SERVICES
+    - SVCS
+    - THERAPEUTICS
+    - BIOSCIENCES
+    - GLOBAL
+    - CAPITAL
+    - CAP
+    - PARTNERS
+    - MANAGEMENT
+    - ADVISORS
+    - INVESTMENTS
+    - TR
+    - TRUST
+    - BANCORP
+    - BANK
+    - PROCESSING
+    - DISTR
+    - INDS
+    - INDUSTRIES

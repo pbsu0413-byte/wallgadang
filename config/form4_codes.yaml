@@ -1,0 +1,92 @@
+version: "1.0.0"
+description: "SEC Form 4 거래 코드(transactionCode)별 한국어 공식 라벨 표 (P/S만 공개시장 등 매수·매도로 표기)"
+
+# 원칙:
+# - 코드 P와 S만 '공개시장 등 매수 / 매도'로 표기한다.
+# - 나머지 코드(A, D, M, F, G 등)는 SEC 공식 코드 설명 그대로 표기하며, 취득/처분(A/D) 표시로 매수/매도를 추정하지 않는다.
+
+transaction_codes:
+  P:
+    label: "공개시장 등 매수"
+    english: "Open market or private purchase of non-derivative or derivative security"
+    is_market_trade: true
+  S:
+    label: "공개시장 등 매도"
+    english: "Open market or private sale of non-derivative or derivative security"
+    is_market_trade: true
+  A:
+    label: "부여·수여 등 취득"
+    english: "Grant, award or other acquisition pursuant to Rule 16b-3(d)"
+    is_market_trade: false
+  D:
+    label: "발행사 등 처분"
+    english: "Disposition to the issuer of issuer equity securities pursuant to Rule 16b-3(e)"
+    is_market_trade: false
+  M:
+    label: "파생증권 행사·전환"
+    english: "Exercise or conversion of derivative security exempted pursuant to Rule 16b-3"
+    is_market_trade: false
+  F:
+    label: "행사가·세금 대납"
+    english: "Payment of exercise price or tax liability by delivering or withholding securities"
+    is_market_trade: false
+  G:
+    label: "증여"
+    english: "Bona fide gift"
+    is_market_trade: false
+  C:
+    label: "파생증권 전환"
+    english: "Conversion of derivative security"
+    is_market_trade: false
+  J:
+    label: "기타 취득 또는 처분"
+    english: "Other acquisition or disposition"
+    is_market_trade: false
+  K:
+    label: "지분 스왑·유사 거래"
+    english: "Transaction in equity swap or instrument with similar characteristics"
+    is_market_trade: false
+  W:
+    label: "상속·유언 등 취득/처분"
+    english: "Acquisition or disposition by will or the laws of descent and distribution"
+    is_market_trade: false
+  X:
+    label: "내가격 파생증권 행사"
+    english: "Exercise of in-the-money or at-the-money derivative security"
+    is_market_trade: false
+  V:
+    label: "자발적 조기 보고"
+    english: "Transaction voluntarily reported earlier than required"
+    is_market_trade: false
+  I:
+    label: "일임 계좌 거래"
+    english: "Discretionary transaction in accordance with Rule 16b-3(f)"
+    is_market_trade: false
+  E:
+    label: "단기 파생 포지션 만료"
+    english: "Expiration of short derivative position"
+    is_market_trade: false
+  H:
+    label: "장기 파생 포지션 만료·취소"
+    english: "Expiration (or cancellation) of long derivative position with value received"
+    is_market_trade: false
+  O:
+    label: "외가격 파생증권 행사"
+    english: "Exercise of out-of-the-money derivative security"
+    is_market_trade: false
+  U:
+    label: "공개매수 등 처분"
+    english: "Disposition pursuant to a tender of shares in a change of control transaction"
+    is_market_trade: false
+  Z:
+    label: "의결권 신탁 예탁·인출"
+    english: "Deposit into or withdrawal from voting trust"
+    is_market_trade: false
+  L:
+    label: "소액 취득"
+    english: "Small acquisition under Rule 16a-6"
+    is_market_trade: false
+
+action_codes:
+  A: "취득(A)"
+  D: "처분(D)"

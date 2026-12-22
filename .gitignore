@@ -1,0 +1,22 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*secret*
+
+# Raw & transient data / caches
+data/raw/
+data/ops/pipeline.lock
+data/ops/llm_daily_usage.json
+data/ops/site_backup/
+data/processed/news_cache.json
+
+# Build & Python caches
+site/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/

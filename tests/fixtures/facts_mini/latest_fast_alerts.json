@@ -1,0 +1,698 @@
+[
+  {
+    "section": "listed_breaking",
+    "hidden_by_config": false,
+    "alert": {
+      "alert_type": "FORM_4",
+      "document_type": "4",
+      "is_amendment": false,
+      "institution_name": "BAKER BROS. ADVISORS LP",
+      "institution_cik": "0001263508",
+      "tracked_role_category": "(a) 보고자",
+      "issuer_cik": "0001157601",
+      "issuer_name": "MADRIGAL PHARMACEUTICALS, INC.",
+      "issuer_ticker": "MDGL",
+      "is_unlisted_no_ticker": false,
+      "security_titles": [
+        "Common Stock"
+      ],
+      "reporting_owners": [
+        "BAKER BROS. ADVISORS LP",
+        "Baker Bros. Advisors (GP) LLC",
+        "BAKER FELIX",
+        "BAKER JULIAN",
+        "667, L.P.",
+        "Baker Brothers Life Sciences LP"
+      ],
+      "owner_details": [
+        {
+          "cik": "0001263508",
+          "name": "BAKER BROS. ADVISORS LP",
+          "relationships": [
+            "이사"
+          ]
+        },
+        {
+          "cik": "0001580575",
+          "name": "Baker Bros. Advisors (GP) LLC",
+          "relationships": [
+            "이사"
+          ]
+        },
+        {
+          "cik": "0001087940",
+          "name": "BAKER FELIX",
+          "relationships": [
+            "이사"
+          ]
+        },
+        {
+          "cik": "0001087939",
+          "name": "BAKER JULIAN",
+          "relationships": [
+            "이사"
+          ]
+        },
+        {
+          "cik": "0001551139",
+          "name": "667, L.P.",
+          "relationships": [
+            "이사"
+          ]
+        },
+        {
+          "cik": "0001363364",
+          "name": "Baker Brothers Life Sciences LP",
+          "relationships": [
+            "이사"
+          ]
+        }
+      ],
+      "has_ownership_disclaimer": true,
+      "subsidiary_holdings_note": "관련 펀드/파트너십 간접 보유분 포함",
+      "filing_date": "2026-11-06",
+      "acceptance_datetime": "2026-11-06 22:30:38 UTC (한국 2026-11-07 07:30)",
+      "trade_date": "2026-11-04",
+      "business_lag_days": 2,
+      "deadline_status": "기한 내",
+      "is_delayed_filing": false,
+      "calendar_lag_days": 2,
+      "is_10b5_1": false,
+      "transaction_codes": [
+        "P"
+      ],
+      "code_summaries": {
+        "P": {
+          "code": "P",
+          "label": "공개시장 등 매수",
+          "total_shares": 91806.0,
+          "count": 5,
+          "action_types": [
+            "A"
+          ],
+          "weighted_avg_price": 381.4896
+        }
+      },
+      "accession_number": "0001193125-26-452132",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1263508/000119312526452132",
+      "source_accession": "0001193125-26-452132",
+      "collected_at": "2026-11-13 01:58:46 UTC",
+      "is_fixture": false,
+      "table1_transactions": [
+        {
+          "table_type": "Table I (일반 보유)",
+          "is_derivative": false,
+          "transaction_date": "2026-11-04",
+          "transaction_code": "P",
+          "transaction_code_label": "공개시장 등 매수",
+          "action_type": "A",
+          "security_title": "Common Stock",
+          "shares": 5586.0,
+          "price_per_share": 366.9922,
+          "shares_after_transaction": 1954462.0,
+          "direct_or_indirect": "I",
+          "nature_of_ownership": "See Footnotes",
+          "footnote_ids": [
+            "F5",
+            "F2",
+            "F3",
+            "F4",
+            "F6",
+            "F7",
+            "F8"
+          ],
+          "underlying_title": "",
+          "underlying_shares": null,
+          "business_lag_days": 2,
+          "is_delayed_row": false
+        },
+        {
+          "table_type": "Table I (일반 보유)",
+          "is_derivative": false,
+          "transaction_date": "2026-11-04",
+          "transaction_code": "P",
+          "transaction_code_label": "공개시장 등 매수",
+          "action_type": "A",
+          "security_title": "Common Stock",
+          "shares": 10080.0,
+          "price_per_share": 368.1134,
+          "shares_after_transaction": 1964542.0,
+          "direct_or_indirect": "I",
+          "nature_of_ownership": "See Footnotes",
+          "footnote_ids": [
+            "F9",
+            "F2",
+            "F3",
+            "F4",
+            "F6",
+            "F7",
+            "F8"
+          ],
+          "underlying_title": "",
+          "underlying_shares": null,
+          "business_lag_days": 2,
+          "is_delayed_row": false
+        },
+        {
+          "table_type": "Table I (일반 보유)",
+          "is_derivative": false,
+          "transaction_date": "2026-11-06",
+          "transaction_code": "P",
+          "transaction_code_label": "공개시장 등 매수",
+          "action_type": "A",
+          "security_title": "Common Stock",
+          "shares": 60400.0,
+          "price_per_share": 383.015,
+          "shares_after_transaction": 2024942.0,
+          "direct_or_indirect": "I",
+          "nature_of_ownership": "See Footnotes",
+          "footnote_ids": [
+            "F2",
+            "F3",
+            "F4",
+            "F6",
+            "F7",
+            "F8"
+          ],
+          "underlying_title": "",
+          "underlying_shares": null,
+          "business_lag_days": 0,
+          "is_delayed_row": false
+        },
+        {
+          "table_type": "Table I (일반 보유)",
+          "is_derivative": false,
+          "transaction_date": "2026-11-06",
+          "transaction_code": "P",
+          "transaction_code_label": "공개시장 등 매수",
+          "action_type": "A",
+          "security_title": "Common Stock",
+          "shares": 13740.0,
+          "price_per_share": 388.29,
+          "shares_after_transaction": 2038682.0,
+          "direct_or_indirect": "I",
+          "nature_of_ownership": "See Footnotes",
+          "footnote_ids": [
+            "F2",
+            "F3",
+            "F4",
+            "F6",
+            "F7",
+            "F8"
+          ],
+          "underlying_title": "",
+          "underlying_shares": null,
+          "business_lag_days": 0,
+          "is_delayed_row": false
+        },
+        {
+          "table_type": "Table I (일반 보유)",
+          "is_derivative": false,
+          "transaction_date": "2026-11-06",
+          "transaction_code": "P",
+          "transaction_code_label": "공개시장 등 매수",
+          "action_type": "A",
+          "security_title": "Common Stock",
+          "shares": 2000.0,
+          "price_per_share": 396.61,
+          "shares_after_transaction": 2040682.0,
+          "direct_or_indirect": "I",
+          "nature_of_ownership": "See Footnotes",
+          "footnote_ids": [
+            "F2",
+            "F3",
+            "F4",
+            "F6",
+            "F7",
+            "F8"
+          ],
+          "underlying_title": "",
+          "underlying_shares": null,
+          "business_lag_days": 0,
+          "is_delayed_row": false
+        }
+      ],
+      "table2_transactions": [],
+      "footnotes": {
+        "F1": "As a result of their ownership interest in (i) Baker Biotech Capital, L.P. and (ii) 667, L.P. (\"667\"), Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in common stock (\"Common Stock\") of Madrigal Pharmaceuticals, Inc. (the \"Issuer\") reported in column 5 of Table I held directly by or held for the benefit of 667, a limited partnership of which the sole general partner is Baker Biotech Capital, L.P., a limited partnership of which the sole general partner is Baker Biotech Capital (GP), LLC, due to their interest in 667 and Baker Biotech Capital, L.P.'s right to receive an allocation of a portion of the profits from 667.",
+        "F2": "Baker Bros. Advisors LP (the \"Adviser\") serves as the investment adviser to 667 and Baker Brothers Life Sciences, L.P. (\"Life Sciences\", and together with 667, the \"Funds\"). In connection with the services provided by the Adviser, the Adviser receives an asset-based management fee that does not confer any pecuniary interest in the securities held directly by the Funds or for the benefit of the Funds. Baker Bros. Advisors (GP) LLC (the \"Adviser GP\") is the Adviser's sole general partner. Julian C. Baker and Felix J. Baker are managing members of the Adviser GP. The Adviser has complete and unlimited discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds. The general partners of the Funds relinquished to the Adviser all discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds.",
+        "F3": "Julian C. Baker, Felix J. Baker, the Adviser GP and the Adviser disclaim beneficial ownership of the securities held directly by or held for the benefit of the Funds except to the extent of their pecuniary interest therein, and this report shall not be deemed an admission that any of Julian C. Baker, Felix J. Baker, the Adviser GP or the Adviser is a beneficial owner of such securities for purposes of Section 16 or any other purpose.",
+        "F4": "Includes beneficial ownership of 3,825 shares of Common Stock received from vested restricted stock units of the Issuer (each an \"RSU\") and 454 shares of Common Stock underlying unvested RSUs previously granted to each of Julian C. Baker, a managing member of the Adviser GP, and Dr. Raymond Cheong, a full-time employee of the Adviser, in their capacity as directors of the Issuer.",
+        "F5": "The price reported in Column 4 is a weighted average price. These shares of Common Stock were traded by Life Sciences in multiple transactions at prices ranging from $366.77 to $367.17, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission (the \"Staff\"), upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote.",
+        "F6": "Pursuant to the policies of the Adviser, the Adviser has voting and dispositive power over the non-qualified stock options exercisable solely into Common Stock (\"Stock Options\"), RSUs and any Common Stock received as a result of the exercise of Stock Options or vesting of RSUs.",
+        "F7": "Pursuant to the policies of the Adviser, Julian C. Baker and Dr. Cheong do not have a right to any of the Issuer's securities issued as compensation for their service on the board of directors of the Issuer and the Funds are entitled to an indirect proportionate pecuniary interest in such securities. The Funds each own an indirect proportionate pecuniary interest in the Stock Options and RSUs. Solely as a result of their ownership interest in (i) the general partners of the Funds and (ii) the Funds, Felix J. Baker and Julian C. Baker may be deemed to have an indirect pecuniary interest in the Stock Options, RSUs and any Common Stock acquired upon the exercise of Stock Options or vesting of RSUs (i.e. no direct pecuniary interest) issued as compensation for such service on the board of directors of the Issuer.",
+        "F8": "After giving effect to the transactions reported herein and as a result of their ownership interest in (i) Baker Brothers Life Sciences Capital, L.P. and (ii) Life Sciences, Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in Common Stock reported in column 5 of Table I held directly by or held for the benefit of Life Sciences, a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital, L.P., a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital (GP), LLC, due to their interest in Life Sciences and Baker Brothers Life Sciences Capital, L.P.'s right to receive an allocation of a portion of the profits from Life Sciences.",
+        "F9": "The price reported in Column 4 is a weighted average price. These shares were traded by Life Sciences in multiple transactions at prices ranging from $367.41 to $368.30, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the Staff, upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote."
+      }
+    },
+    "card": {
+      "alert": {
+        "alert_type": "FORM_4",
+        "document_type": "4",
+        "is_amendment": false,
+        "institution_name": "BAKER BROS. ADVISORS LP",
+        "institution_cik": "0001263508",
+        "tracked_role_category": "(a) 보고자",
+        "issuer_cik": "0001157601",
+        "issuer_name": "MADRIGAL PHARMACEUTICALS, INC.",
+        "issuer_ticker": "MDGL",
+        "is_unlisted_no_ticker": false,
+        "security_titles": [
+          "Common Stock"
+        ],
+        "reporting_owners": [
+          "BAKER BROS. ADVISORS LP",
+          "Baker Bros. Advisors (GP) LLC",
+          "BAKER FELIX",
+          "BAKER JULIAN",
+          "667, L.P.",
+          "Baker Brothers Life Sciences LP"
+        ],
+        "owner_details": [
+          {
+            "cik": "0001263508",
+            "name": "BAKER BROS. ADVISORS LP",
+            "relationships": [
+              "이사"
+            ]
+          },
+          {
+            "cik": "0001580575",
+            "name": "Baker Bros. Advisors (GP) LLC",
+            "relationships": [
+              "이사"
+            ]
+          },
+          {
+            "cik": "0001087940",
+            "name": "BAKER FELIX",
+            "relationships": [
+              "이사"
+            ]
+          },
+          {
+            "cik": "0001087939",
+            "name": "BAKER JULIAN",
+            "relationships": [
+              "이사"
+            ]
+          },
+          {
+            "cik": "0001551139",
+            "name": "667, L.P.",
+            "relationships": [
+              "이사"
+            ]
+          },
+          {
+            "cik": "0001363364",
+            "name": "Baker Brothers Life Sciences LP",
+            "relationships": [
+              "이사"
+            ]
+          }
+        ],
+        "has_ownership_disclaimer": true,
+        "subsidiary_holdings_note": "관련 펀드/파트너십 간접 보유분 포함",
+        "filing_date": "2026-11-06",
+        "acceptance_datetime": "2026-11-06 22:30:38 UTC (한국 2026-11-07 07:30)",
+        "trade_date": "2026-11-04",
+        "business_lag_days": 2,
+        "deadline_status": "기한 내",
+        "is_delayed_filing": false,
+        "calendar_lag_days": 2,
+        "is_10b5_1": false,
+        "transaction_codes": [
+          "P"
+        ],
+        "code_summaries": {
+          "P": {
+            "code": "P",
+            "label": "공개시장 등 매수",
+            "total_shares": 91806.0,
+            "count": 5,
+            "action_types": [
+              "A"
+            ],
+            "weighted_avg_price": 381.4896
+          }
+        },
+        "accession_number": "0001193125-26-452132",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1263508/000119312526452132",
+        "source_accession": "0001193125-26-452132",
+        "collected_at": "2026-11-13 01:58:46 UTC",
+        "is_fixture": false,
+        "table1_transactions": [
+          {
+            "table_type": "Table I (일반 보유)",
+            "is_derivative": false,
+            "transaction_date": "2026-11-04",
+            "transaction_code": "P",
+            "transaction_code_label": "공개시장 등 매수",
+            "action_type": "A",
+            "security_title": "Common Stock",
+            "shares": 5586.0,
+            "price_per_share": 366.9922,
+            "shares_after_transaction": 1954462.0,
+            "direct_or_indirect": "I",
+            "nature_of_ownership": "See Footnotes",
+            "footnote_ids": [
+              "F5",
+              "F2",
+              "F3",
+              "F4",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "underlying_title": "",
+            "underlying_shares": null,
+            "business_lag_days": 2,
+            "is_delayed_row": false
+          },
+          {
+            "table_type": "Table I (일반 보유)",
+            "is_derivative": false,
+            "transaction_date": "2026-11-04",
+            "transaction_code": "P",
+            "transaction_code_label": "공개시장 등 매수",
+            "action_type": "A",
+            "security_title": "Common Stock",
+            "shares": 10080.0,
+            "price_per_share": 368.1134,
+            "shares_after_transaction": 1964542.0,
+            "direct_or_indirect": "I",
+            "nature_of_ownership": "See Footnotes",
+            "footnote_ids": [
+              "F9",
+              "F2",
+              "F3",
+              "F4",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "underlying_title": "",
+            "underlying_shares": null,
+            "business_lag_days": 2,
+            "is_delayed_row": false
+          },
+          {
+            "table_type": "Table I (일반 보유)",
+            "is_derivative": false,
+            "transaction_date": "2026-11-06",
+            "transaction_code": "P",
+            "transaction_code_label": "공개시장 등 매수",
+            "action_type": "A",
+            "security_title": "Common Stock",
+            "shares": 60400.0,
+            "price_per_share": 383.015,
+            "shares_after_transaction": 2024942.0,
+            "direct_or_indirect": "I",
+            "nature_of_ownership": "See Footnotes",
+            "footnote_ids": [
+              "F2",
+              "F3",
+              "F4",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "underlying_title": "",
+            "underlying_shares": null,
+            "business_lag_days": 0,
+            "is_delayed_row": false
+          },
+          {
+            "table_type": "Table I (일반 보유)",
+            "is_derivative": false,
+            "transaction_date": "2026-11-06",
+            "transaction_code": "P",
+            "transaction_code_label": "공개시장 등 매수",
+            "action_type": "A",
+            "security_title": "Common Stock",
+            "shares": 13740.0,
+            "price_per_share": 388.29,
+            "shares_after_transaction": 2038682.0,
+            "direct_or_indirect": "I",
+            "nature_of_ownership": "See Footnotes",
+            "footnote_ids": [
+              "F2",
+              "F3",
+              "F4",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "underlying_title": "",
+            "underlying_shares": null,
+            "business_lag_days": 0,
+            "is_delayed_row": false
+          },
+          {
+            "table_type": "Table I (일반 보유)",
+            "is_derivative": false,
+            "transaction_date": "2026-11-06",
+            "transaction_code": "P",
+            "transaction_code_label": "공개시장 등 매수",
+            "action_type": "A",
+            "security_title": "Common Stock",
+            "shares": 2000.0,
+            "price_per_share": 396.61,
+            "shares_after_transaction": 2040682.0,
+            "direct_or_indirect": "I",
+            "nature_of_ownership": "See Footnotes",
+            "footnote_ids": [
+              "F2",
+              "F3",
+              "F4",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "underlying_title": "",
+            "underlying_shares": null,
+            "business_lag_days": 0,
+            "is_delayed_row": false
+          }
+        ],
+        "table2_transactions": [],
+        "footnotes": {
+          "F1": "As a result of their ownership interest in (i) Baker Biotech Capital, L.P. and (ii) 667, L.P. (\"667\"), Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in common stock (\"Common Stock\") of Madrigal Pharmaceuticals, Inc. (the \"Issuer\") reported in column 5 of Table I held directly by or held for the benefit of 667, a limited partnership of which the sole general partner is Baker Biotech Capital, L.P., a limited partnership of which the sole general partner is Baker Biotech Capital (GP), LLC, due to their interest in 667 and Baker Biotech Capital, L.P.'s right to receive an allocation of a portion of the profits from 667.",
+          "F2": "Baker Bros. Advisors LP (the \"Adviser\") serves as the investment adviser to 667 and Baker Brothers Life Sciences, L.P. (\"Life Sciences\", and together with 667, the \"Funds\"). In connection with the services provided by the Adviser, the Adviser receives an asset-based management fee that does not confer any pecuniary interest in the securities held directly by the Funds or for the benefit of the Funds. Baker Bros. Advisors (GP) LLC (the \"Adviser GP\") is the Adviser's sole general partner. Julian C. Baker and Felix J. Baker are managing members of the Adviser GP. The Adviser has complete and unlimited discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds. The general partners of the Funds relinquished to the Adviser all discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds.",
+          "F3": "Julian C. Baker, Felix J. Baker, the Adviser GP and the Adviser disclaim beneficial ownership of the securities held directly by or held for the benefit of the Funds except to the extent of their pecuniary interest therein, and this report shall not be deemed an admission that any of Julian C. Baker, Felix J. Baker, the Adviser GP or the Adviser is a beneficial owner of such securities for purposes of Section 16 or any other purpose.",
+          "F4": "Includes beneficial ownership of 3,825 shares of Common Stock received from vested restricted stock units of the Issuer (each an \"RSU\") and 454 shares of Common Stock underlying unvested RSUs previously granted to each of Julian C. Baker, a managing member of the Adviser GP, and Dr. Raymond Cheong, a full-time employee of the Adviser, in their capacity as directors of the Issuer.",
+          "F5": "The price reported in Column 4 is a weighted average price. These shares of Common Stock were traded by Life Sciences in multiple transactions at prices ranging from $366.77 to $367.17, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission (the \"Staff\"), upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote.",
+          "F6": "Pursuant to the policies of the Adviser, the Adviser has voting and dispositive power over the non-qualified stock options exercisable solely into Common Stock (\"Stock Options\"), RSUs and any Common Stock received as a result of the exercise of Stock Options or vesting of RSUs.",
+          "F7": "Pursuant to the policies of the Adviser, Julian C. Baker and Dr. Cheong do not have a right to any of the Issuer's securities issued as compensation for their service on the board of directors of the Issuer and the Funds are entitled to an indirect proportionate pecuniary interest in such securities. The Funds each own an indirect proportionate pecuniary interest in the Stock Options and RSUs. Solely as a result of their ownership interest in (i) the general partners of the Funds and (ii) the Funds, Felix J. Baker and Julian C. Baker may be deemed to have an indirect pecuniary interest in the Stock Options, RSUs and any Common Stock acquired upon the exercise of Stock Options or vesting of RSUs (i.e. no direct pecuniary interest) issued as compensation for such service on the board of directors of the Issuer.",
+          "F8": "After giving effect to the transactions reported herein and as a result of their ownership interest in (i) Baker Brothers Life Sciences Capital, L.P. and (ii) Life Sciences, Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in Common Stock reported in column 5 of Table I held directly by or held for the benefit of Life Sciences, a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital, L.P., a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital (GP), LLC, due to their interest in Life Sciences and Baker Brothers Life Sciences Capital, L.P.'s right to receive an allocation of a portion of the profits from Life Sciences.",
+          "F9": "The price reported in Column 4 is a weighted average price. These shares were traded by Life Sciences in multiple transactions at prices ranging from $367.41 to $368.30, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the Staff, upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote."
+        }
+      },
+      "header_block": "BAKER BROS. ADVISORS LP이 MADRIGAL PHARMACEUTICALS, INC.(MDGL)에 대해 Form 4를 제출함 (거래 코드: P)",
+      "fact_block": "- **추적 기관 역할**: BAKER BROS. ADVISORS LP (CIK: 0001263508) -> **(a) 보고자**\n- **실제 보고자 및 관계**: BAKER BROS. ADVISORS LP (이사); Baker Bros. Advisors (GP) LLC (이사); BAKER FELIX (이사); BAKER JULIAN (이사); 667, L.P. (이사); Baker Brothers Life Sciences LP (이사) | **공동 보고자 포함** | **소유권 부인 각주 있음**\n- **대상 발행사**: MADRIGAL PHARMACEUTICALS, INC. (MDGL)\n- **대상 증권 명칭**: Common Stock\n- **공시 서식**: Form 4\n- **기준 거래일**: 2026-11-04\n- **제출(접수) 시각**: 2026-11-06 22:30:38 UTC (한국 2026-11-07 07:30) (공시일: 2026-11-06)\n- **시차 및 기한**: **영업일 기준 2일 (기한 내)** / 보조(달력일 기준 2일)\n- **10b5-1 거래계획**: 미체크 (해당 없음)\n- **간접 보유 상세(각주 기재 사실)**: 관련 펀드/파트너십 간접 보유분 포함\n- **코드별 거래 요약**:\n  - 코드 `P` (공개시장 등 매수, 서류 취득/처분 표시: A): **91,806주** (5건, 가중평균 단가 $381.49)\n- **Table I (일반 보유) 행별 거래 및 거래 후 보유 수량** (거래 후 보유 수량은 소유 형태(직접/간접)별·행별로 기재되며 임의로 합산하지 않습니다.):\n  - 행 1: 2026-11-04 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 5,586주 (단가 $366.99) | 거래 후 보유: **1,954,462주** (간접 보유(I: See Footnotes)) [각주: F5, F2, F3, F4, F6, F7, F8]\n  - 행 2: 2026-11-04 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 10,080주 (단가 $368.11) | 거래 후 보유: **1,964,542주** (간접 보유(I: See Footnotes)) [각주: F9, F2, F3, F4, F6, F7, F8]\n  - 행 3: 2026-11-06 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 60,400주 (단가 $383.01) | 거래 후 보유: **2,024,942주** (간접 보유(I: See Footnotes)) [각주: F2, F3, F4, F6, F7, F8]\n  - 행 4: 2026-11-06 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 13,740주 (단가 $388.29) | 거래 후 보유: **2,038,682주** (간접 보유(I: See Footnotes)) [각주: F2, F3, F4, F6, F7, F8]\n  - 행 5: 2026-11-06 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 2,000주 (단가 $396.61) | 거래 후 보유: **2,040,682주** (간접 보유(I: See Footnotes)) [각주: F2, F3, F4, F6, F7, F8]\n- **공식 원문**: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1263508/000119312526452132)\n- **출처 및 수집 정보**: 접수번호 `0001193125-26-452132` | 수집 시각: 2026-11-13 01:58:46 UTC | is_fixture: False",
+      "footnote_block": "- **각주 처리 방식**: 코드 기반 원문 압축 (LLM 미사용 · 추론/해석 없음)\n- **[F1]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사): Baker Biotech Capital, L.P., Baker Biotech Capital (GP), LLC, 667, L.P.]\n- **[F2]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사): Baker Brothers Life Sciences, L.P., Baker Bros. Advisors LP]\n- **[F3]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사) / 소유권 부인 조항 포함]\n- **[F4]** [분류 못 함 (원문 참조)]\n- **[F5]** [가중평균 단가 안내: 가격 범위 $366.77 ~ $367.17]\n- **[F6]** [분류 못 함 (원문 참조)]\n- **[F7]** [분류 못 함 (원문 참조)]\n- **[F8]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사): Baker Brothers Life Sciences Capital, L.P., Baker Brothers Life Sciences Capital (GP), LLC]\n- **[F9]** [가중평균 단가 안내: 가격 범위 $367.41 ~ $368.30]\n<details>\n<summary>공식 영문 각주 원문 보기 (9건)</summary>\n\n```text\n[F1] As a result of their ownership interest in (i) Baker Biotech Capital, L.P. and (ii) 667, L.P. (\"667\"), Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in common stock (\"Common Stock\") of Madrigal Pharmaceuticals, Inc. (the \"Issuer\") reported in column 5 of Table I held directly by or held for the benefit of 667, a limited partnership of which the sole general partner is Baker Biotech Capital, L.P., a limited partnership of which the sole general partner is Baker Biotech Capital (GP), LLC, due to their interest in 667 and Baker Biotech Capital, L.P.'s right to receive an allocation of a portion of the profits from 667.\n[F2] Baker Bros. Advisors LP (the \"Adviser\") serves as the investment adviser to 667 and Baker Brothers Life Sciences, L.P. (\"Life Sciences\", and together with 667, the \"Funds\"). In connection with the services provided by the Adviser, the Adviser receives an asset-based management fee that does not confer any pecuniary interest in the securities held directly by the Funds or for the benefit of the Funds. Baker Bros. Advisors (GP) LLC (the \"Adviser GP\") is the Adviser's sole general partner. Julian C. Baker and Felix J. Baker are managing members of the Adviser GP. The Adviser has complete and unlimited discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds. The general partners of the Funds relinquished to the Adviser all discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds.\n[F3] Julian C. Baker, Felix J. Baker, the Adviser GP and the Adviser disclaim beneficial ownership of the securities held directly by or held for the benefit of the Funds except to the extent of their pecuniary interest therein, and this report shall not be deemed an admission that any of Julian C. Baker, Felix J. Baker, the Adviser GP or the Adviser is a beneficial owner of such securities for purposes of Section 16 or any other purpose.\n[F4] Includes beneficial ownership of 3,825 shares of Common Stock received from vested restricted stock units of the Issuer (each an \"RSU\") and 454 shares of Common Stock underlying unvested RSUs previously granted to each of Julian C. Baker, a managing member of the Adviser GP, and Dr. Raymond Cheong, a full-time employee of the Adviser, in their capacity as directors of the Issuer.\n[F5] The price reported in Column 4 is a weighted average price. These shares of Common Stock were traded by Life Sciences in multiple transactions at prices ranging from $366.77 to $367.17, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission (the \"Staff\"), upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote.\n[F6] Pursuant to the policies of the Adviser, the Adviser has voting and dispositive power over the non-qualified stock options exercisable solely into Common Stock (\"Stock Options\"), RSUs and any Common Stock received as a result of the exercise of Stock Options or vesting of RSUs.\n[F7] Pursuant to the policies of the Adviser, Julian C. Baker and Dr. Cheong do not have a right to any of the Issuer's securities issued as compensation for their service on the board of directors of the Issuer and the Funds are entitled to an indirect proportionate pecuniary interest in such securities. The Funds each own an indirect proportionate pecuniary interest in the Stock Options and RSUs. Solely as a result of their ownership interest in (i) the general partners of the Funds and (ii) the Funds, Felix J. Baker and Julian C. Baker may be deemed to have an indirect pecuniary interest in the Stock Options, RSUs and any Common Stock acquired upon the exercise of Stock Options or vesting of RSUs (i.e. no direct pecuniary interest) issued as compensation for such service on the board of directors of the Issuer.\n[F8] After giving effect to the transactions reported herein and as a result of their ownership interest in (i) Baker Brothers Life Sciences Capital, L.P. and (ii) Life Sciences, Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in Common Stock reported in column 5 of Table I held directly by or held for the benefit of Life Sciences, a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital, L.P., a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital (GP), LLC, due to their interest in Life Sciences and Baker Brothers Life Sciences Capital, L.P.'s right to receive an allocation of a portion of the profits from Life Sciences.\n[F9] The price reported in Column 4 is a weighted average price. These shares were traded by Life Sciences in multiple transactions at prices ranging from $367.41 to $368.30, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the Staff, upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote.\n```\n</details>\n- 공식 원문 전체 확인: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1263508/000119312526452132)",
+      "fixed_scope_and_code_block": "- **적용 범위**: 임원·이사·10% 초과 보유자의 Form 4만 해당하며, 대부분의 13F 보유 종목 변화는 여기에 나타나지 않습니다.\n- **코드 기준**: 코드 `P`=공개시장 등 매수 (참고: 코드 `P`/`S`만 공개시장 등 매수·매도이며, `A`/`D`/`G` 등은 서류의 취득/처분(A/D) 표시와 별개인 공식 거래 코드 설명입니다.)",
+      "rule_block_hana": "**하나 (규정 안내자)**: \"Form 4의 법정 기한은 2영업일이며, 이 제출은 2영업일 만에 접수되었습니다 (기한 내).\"",
+      "caution_block_sera": "**세라 (신중한 독자)**: \"이 서류는 거래 사실과 각주 외에 거래 이유나 향후 계획을 말해 주지 않으므로 추가 해석을 피해야 합니다.\"",
+      "dialogue_lua_yuna": "**루아 (호기심 막내)**: \"이번 공시의 코드 `P`는 일반 주식 매매와 어떻게 다르게 읽어야 하나요?\"\n\n**유나 (메인 진행자)**: \"답변드리면, 공식 코드 설명 기준 `P`는 '공개시장 등 매수'을 뜻하며, 보고자 BAKER BROS. ADVISORS LP의 MADRIGAL PHARMACEUTICALS, INC.(Common Stock) 공시 사실만 정리해 두고 넘어가겠습니다.\""
+    },
+    "is_valid": true,
+    "validation_failures": [],
+    "markdown": "### BAKER BROS. ADVISORS LP이 MADRIGAL PHARMACEUTICALS, INC.(MDGL)에 대해 Form 4를 제출함 (거래 코드: P)\n\n#### 📊 공시 팩트 데이터 (Factual Block)\n- **추적 기관 역할**: BAKER BROS. ADVISORS LP (CIK: 0001263508) -> **(a) 보고자**\n- **실제 보고자 및 관계**: BAKER BROS. ADVISORS LP (이사); Baker Bros. Advisors (GP) LLC (이사); BAKER FELIX (이사); BAKER JULIAN (이사); 667, L.P. (이사); Baker Brothers Life Sciences LP (이사) | **공동 보고자 포함** | **소유권 부인 각주 있음**\n- **대상 발행사**: MADRIGAL PHARMACEUTICALS, INC. (MDGL)\n- **대상 증권 명칭**: Common Stock\n- **공시 서식**: Form 4\n- **기준 거래일**: 2026-11-04\n- **제출(접수) 시각**: 2026-11-06 22:30:38 UTC (한국 2026-11-07 07:30) (공시일: 2026-11-06)\n- **시차 및 기한**: **영업일 기준 2일 (기한 내)** / 보조(달력일 기준 2일)\n- **10b5-1 거래계획**: 미체크 (해당 없음)\n- **간접 보유 상세(각주 기재 사실)**: 관련 펀드/파트너십 간접 보유분 포함\n- **코드별 거래 요약**:\n  - 코드 `P` (공개시장 등 매수, 서류 취득/처분 표시: A): **91,806주** (5건, 가중평균 단가 $381.49)\n- **Table I (일반 보유) 행별 거래 및 거래 후 보유 수량** (거래 후 보유 수량은 소유 형태(직접/간접)별·행별로 기재되며 임의로 합산하지 않습니다.):\n  - 행 1: 2026-11-04 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 5,586주 (단가 $366.99) | 거래 후 보유: **1,954,462주** (간접 보유(I: See Footnotes)) [각주: F5, F2, F3, F4, F6, F7, F8]\n  - 행 2: 2026-11-04 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 10,080주 (단가 $368.11) | 거래 후 보유: **1,964,542주** (간접 보유(I: See Footnotes)) [각주: F9, F2, F3, F4, F6, F7, F8]\n  - 행 3: 2026-11-06 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 60,400주 (단가 $383.01) | 거래 후 보유: **2,024,942주** (간접 보유(I: See Footnotes)) [각주: F2, F3, F4, F6, F7, F8]\n  - 행 4: 2026-11-06 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 13,740주 (단가 $388.29) | 거래 후 보유: **2,038,682주** (간접 보유(I: See Footnotes)) [각주: F2, F3, F4, F6, F7, F8]\n  - 행 5: 2026-11-06 | Common Stock | 코드 `P` (공개시장 등 매수, 표시 A) | 2,000주 (단가 $396.61) | 거래 후 보유: **2,040,682주** (간접 보유(I: See Footnotes)) [각주: F2, F3, F4, F6, F7, F8]\n- **공식 원문**: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1263508/000119312526452132)\n- **출처 및 수집 정보**: 접수번호 `0001193125-26-452132` | 수집 시각: 2026-11-13 01:58:46 UTC | is_fixture: False\n\n#### 📝 서류 각주 (제출자 공식 설명)\n- **각주 처리 방식**: 코드 기반 원문 압축 (LLM 미사용 · 추론/해석 없음)\n- **[F1]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사): Baker Biotech Capital, L.P., Baker Biotech Capital (GP), LLC, 667, L.P.]\n- **[F2]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사): Baker Brothers Life Sciences, L.P., Baker Bros. Advisors LP]\n- **[F3]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사) / 소유권 부인 조항 포함]\n- **[F4]** [분류 못 함 (원문 참조)]\n- **[F5]** [가중평균 단가 안내: 가격 범위 $366.77 ~ $367.17]\n- **[F6]** [분류 못 함 (원문 참조)]\n- **[F7]** [분류 못 함 (원문 참조)]\n- **[F8]** [각주에 명시된 다른 주체 명의 보유분 (확인된 유형: 펀드/자문사): Baker Brothers Life Sciences Capital, L.P., Baker Brothers Life Sciences Capital (GP), LLC]\n- **[F9]** [가중평균 단가 안내: 가격 범위 $367.41 ~ $368.30]\n<details>\n<summary>공식 영문 각주 원문 보기 (9건)</summary>\n\n```text\n[F1] As a result of their ownership interest in (i) Baker Biotech Capital, L.P. and (ii) 667, L.P. (\"667\"), Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in common stock (\"Common Stock\") of Madrigal Pharmaceuticals, Inc. (the \"Issuer\") reported in column 5 of Table I held directly by or held for the benefit of 667, a limited partnership of which the sole general partner is Baker Biotech Capital, L.P., a limited partnership of which the sole general partner is Baker Biotech Capital (GP), LLC, due to their interest in 667 and Baker Biotech Capital, L.P.'s right to receive an allocation of a portion of the profits from 667.\n[F2] Baker Bros. Advisors LP (the \"Adviser\") serves as the investment adviser to 667 and Baker Brothers Life Sciences, L.P. (\"Life Sciences\", and together with 667, the \"Funds\"). In connection with the services provided by the Adviser, the Adviser receives an asset-based management fee that does not confer any pecuniary interest in the securities held directly by the Funds or for the benefit of the Funds. Baker Bros. Advisors (GP) LLC (the \"Adviser GP\") is the Adviser's sole general partner. Julian C. Baker and Felix J. Baker are managing members of the Adviser GP. The Adviser has complete and unlimited discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds. The general partners of the Funds relinquished to the Adviser all discretion and authority with respect to the investment and voting power of the securities held directly by the Funds or for the benefit of the Funds.\n[F3] Julian C. Baker, Felix J. Baker, the Adviser GP and the Adviser disclaim beneficial ownership of the securities held directly by or held for the benefit of the Funds except to the extent of their pecuniary interest therein, and this report shall not be deemed an admission that any of Julian C. Baker, Felix J. Baker, the Adviser GP or the Adviser is a beneficial owner of such securities for purposes of Section 16 or any other purpose.\n[F4] Includes beneficial ownership of 3,825 shares of Common Stock received from vested restricted stock units of the Issuer (each an \"RSU\") and 454 shares of Common Stock underlying unvested RSUs previously granted to each of Julian C. Baker, a managing member of the Adviser GP, and Dr. Raymond Cheong, a full-time employee of the Adviser, in their capacity as directors of the Issuer.\n[F5] The price reported in Column 4 is a weighted average price. These shares of Common Stock were traded by Life Sciences in multiple transactions at prices ranging from $366.77 to $367.17, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission (the \"Staff\"), upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote.\n[F6] Pursuant to the policies of the Adviser, the Adviser has voting and dispositive power over the non-qualified stock options exercisable solely into Common Stock (\"Stock Options\"), RSUs and any Common Stock received as a result of the exercise of Stock Options or vesting of RSUs.\n[F7] Pursuant to the policies of the Adviser, Julian C. Baker and Dr. Cheong do not have a right to any of the Issuer's securities issued as compensation for their service on the board of directors of the Issuer and the Funds are entitled to an indirect proportionate pecuniary interest in such securities. The Funds each own an indirect proportionate pecuniary interest in the Stock Options and RSUs. Solely as a result of their ownership interest in (i) the general partners of the Funds and (ii) the Funds, Felix J. Baker and Julian C. Baker may be deemed to have an indirect pecuniary interest in the Stock Options, RSUs and any Common Stock acquired upon the exercise of Stock Options or vesting of RSUs (i.e. no direct pecuniary interest) issued as compensation for such service on the board of directors of the Issuer.\n[F8] After giving effect to the transactions reported herein and as a result of their ownership interest in (i) Baker Brothers Life Sciences Capital, L.P. and (ii) Life Sciences, Julian C. Baker and Felix J. Baker each may be deemed to have an indirect pecuniary interest in Common Stock reported in column 5 of Table I held directly by or held for the benefit of Life Sciences, a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital, L.P., a limited partnership of which the sole general partner is Baker Brothers Life Sciences Capital (GP), LLC, due to their interest in Life Sciences and Baker Brothers Life Sciences Capital, L.P.'s right to receive an allocation of a portion of the profits from Life Sciences.\n[F9] The price reported in Column 4 is a weighted average price. These shares were traded by Life Sciences in multiple transactions at prices ranging from $367.41 to $368.30, inclusive. The reporting persons undertake to provide to the Issuer, any security holder of the Issuer, or the Staff, upon request, full information regarding the number of shares traded at each separate price within the range set forth in this footnote.\n```\n</details>\n- 공식 원문 전체 확인: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1263508/000119312526452132)\n\n#### 📌 제도 범위 및 코드 안내 (고정 블록)\n- **적용 범위**: 임원·이사·10% 초과 보유자의 Form 4만 해당하며, 대부분의 13F 보유 종목 변화는 여기에 나타나지 않습니다.\n- **코드 기준**: 코드 `P`=공개시장 등 매수 (참고: 코드 `P`/`S`만 공개시장 등 매수·매도이며, `A`/`D`/`G` 등은 서류의 취득/처분(A/D) 표시와 별개인 공식 거래 코드 설명입니다.)\n\n#### 🎙️ 크루 브리핑\n**하나 (규정 안내자)**: \"Form 4의 법정 기한은 2영업일이며, 이 제출은 2영업일 만에 접수되었습니다 (기한 내).\"\n\n**세라 (신중한 독자)**: \"이 서류는 거래 사실과 각주 외에 거래 이유나 향후 계획을 말해 주지 않으므로 추가 해석을 피해야 합니다.\"\n\n**루아 (호기심 막내)**: \"이번 공시의 코드 `P`는 일반 주식 매매와 어떻게 다르게 읽어야 하나요?\"\n\n**유나 (메인 진행자)**: \"답변드리면, 공식 코드 설명 기준 `P`는 '공개시장 등 매수'을 뜻하며, 보고자 BAKER BROS. ADVISORS LP의 MADRIGAL PHARMACEUTICALS, INC.(Common Stock) 공시 사실만 정리해 두고 넘어가겠습니다.\"\n\n> [!NOTE]\n> 본 카드는 SEC EDGAR 원본 Form 4 XML 데이터만 전달하며 투자 권유나 주가 예측이 아닙니다."
+  },
+  {
+    "section": "issuer_insider",
+    "hidden_by_config": true,
+    "alert": {
+      "alert_type": "FORM_4",
+      "document_type": "4",
+      "is_amendment": false,
+      "institution_name": "BERKSHIRE HATHAWAY INC",
+      "institution_cik": "0001067983",
+      "tracked_role_category": "(b) 발행사(임직원 거래)",
+      "issuer_cik": "0001067983",
+      "issuer_name": "BERKSHIRE HATHAWAY INC",
+      "issuer_ticker": "BRK.A",
+      "is_unlisted_no_ticker": false,
+      "security_titles": [
+        "Class B Common Stock"
+      ],
+      "reporting_owners": [
+        "Jain Ajit"
+      ],
+      "owner_details": [
+        {
+          "cik": "0001728451",
+          "name": "Jain Ajit",
+          "relationships": [
+            "이사",
+            "임원(Vice Chairman)"
+          ]
+        }
+      ],
+      "has_ownership_disclaimer": false,
+      "subsidiary_holdings_note": "",
+      "filing_date": "2026-10-23",
+      "acceptance_datetime": "2026-10-23 20:38:16 UTC (한국 2026-10-24 05:38)",
+      "trade_date": "2026-10-21",
+      "business_lag_days": 2,
+      "deadline_status": "기한 내",
+      "is_delayed_filing": false,
+      "calendar_lag_days": 2,
+      "is_10b5_1": false,
+      "transaction_codes": [
+        "G"
+      ],
+      "code_summaries": {
+        "G": {
+          "code": "G",
+          "label": "증여",
+          "total_shares": 19.0,
+          "count": 1,
+          "action_types": [
+            "D"
+          ],
+          "weighted_avg_price": null
+        }
+      },
+      "accession_number": "0001728451-26-000005",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005",
+      "source_accession": "0001728451-26-000005",
+      "collected_at": "2026-11-13 01:58:43 UTC",
+      "is_fixture": false,
+      "table1_transactions": [
+        {
+          "table_type": "Table I (일반 보유)",
+          "is_derivative": false,
+          "transaction_date": "2026-10-21",
+          "transaction_code": "G",
+          "transaction_code_label": "증여",
+          "action_type": "D",
+          "security_title": "Class B Common Stock",
+          "shares": 19.0,
+          "price_per_share": null,
+          "shares_after_transaction": 298.0,
+          "direct_or_indirect": "D",
+          "nature_of_ownership": "",
+          "footnote_ids": [
+            "F1"
+          ],
+          "underlying_title": "",
+          "underlying_shares": null,
+          "business_lag_days": 2,
+          "is_delayed_row": false
+        }
+      ],
+      "table2_transactions": [],
+      "footnotes": {
+        "F1": "On October 21st, the Reporting Person made charitable gifts totaling 19 shares of Class B Common stock.",
+        "F2": "Each share of Class A Common Stock is convertible at any time at the option of the holder into 1,500 shares of Class B Common Stock.",
+        "F3": "Family trusts established by the Reporting Person's spouse for the benefit of the Reporting Person's descendants own 17 shares of Class A Common Stock.",
+        "F4": "Family trusts established by the Reporting Person for the benefit of the Reporting Person's descendants own 38 shares of Class A Common Stock.",
+        "F5": "The non-profit corporation Jain Foundation, Inc. owns 50 shares of Class A Common Stock."
+      }
+    },
+    "card": {
+      "alert": {
+        "alert_type": "FORM_4",
+        "document_type": "4",
+        "is_amendment": false,
+        "institution_name": "BERKSHIRE HATHAWAY INC",
+        "institution_cik": "0001067983",
+        "tracked_role_category": "(b) 발행사(임직원 거래)",
+        "issuer_cik": "0001067983",
+        "issuer_name": "BERKSHIRE HATHAWAY INC",
+        "issuer_ticker": "BRK.A",
+        "is_unlisted_no_ticker": false,
+        "security_titles": [
+          "Class B Common Stock"
+        ],
+        "reporting_owners": [
+          "Jain Ajit"
+        ],
+        "owner_details": [
+          {
+            "cik": "0001728451",
+            "name": "Jain Ajit",
+            "relationships": [
+              "이사",
+              "임원(Vice Chairman)"
+            ]
+          }
+        ],
+        "has_ownership_disclaimer": false,
+        "subsidiary_holdings_note": "",
+        "filing_date": "2026-10-23",
+        "acceptance_datetime": "2026-10-23 20:38:16 UTC (한국 2026-10-24 05:38)",
+        "trade_date": "2026-10-21",
+        "business_lag_days": 2,
+        "deadline_status": "기한 내",
+        "is_delayed_filing": false,
+        "calendar_lag_days": 2,
+        "is_10b5_1": false,
+        "transaction_codes": [
+          "G"
+        ],
+        "code_summaries": {
+          "G": {
+            "code": "G",
+            "label": "증여",
+            "total_shares": 19.0,
+            "count": 1,
+            "action_types": [
+              "D"
+            ],
+            "weighted_avg_price": null
+          }
+        },
+        "accession_number": "0001728451-26-000005",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005",
+        "source_accession": "0001728451-26-000005",
+        "collected_at": "2026-11-13 01:58:43 UTC",
+        "is_fixture": false,
+        "table1_transactions": [
+          {
+            "table_type": "Table I (일반 보유)",
+            "is_derivative": false,
+            "transaction_date": "2026-10-21",
+            "transaction_code": "G",
+            "transaction_code_label": "증여",
+            "action_type": "D",
+            "security_title": "Class B Common Stock",
+            "shares": 19.0,
+            "price_per_share": null,
+            "shares_after_transaction": 298.0,
+            "direct_or_indirect": "D",
+            "nature_of_ownership": "",
+            "footnote_ids": [
+              "F1"
+            ],
+            "underlying_title": "",
+            "underlying_shares": null,
+            "business_lag_days": 2,
+            "is_delayed_row": false
+          }
+        ],
+        "table2_transactions": [],
+        "footnotes": {
+          "F1": "On October 21st, the Reporting Person made charitable gifts totaling 19 shares of Class B Common stock.",
+          "F2": "Each share of Class A Common Stock is convertible at any time at the option of the holder into 1,500 shares of Class B Common Stock.",
+          "F3": "Family trusts established by the Reporting Person's spouse for the benefit of the Reporting Person's descendants own 17 shares of Class A Common Stock.",
+          "F4": "Family trusts established by the Reporting Person for the benefit of the Reporting Person's descendants own 38 shares of Class A Common Stock.",
+          "F5": "The non-profit corporation Jain Foundation, Inc. owns 50 shares of Class A Common Stock."
+        }
+      },
+      "header_block": "BERKSHIRE HATHAWAY INC 관련 Form 4 (보고자: Jain Ajit · 이사, 임원(Vice Chairman), 거래 코드: G)",
+      "fact_block": "- **추적 기관 역할**: BERKSHIRE HATHAWAY INC (CIK: 0001067983) -> **(b) 발행사(임직원 거래)**\n- **실제 보고자 및 관계**: Jain Ajit (이사, 임원(Vice Chairman))\n- **대상 발행사**: BERKSHIRE HATHAWAY INC (BRK.A)\n- **대상 증권 명칭**: Class B Common Stock\n- **공시 서식**: Form 4\n- **기준 거래일**: 2026-10-21\n- **제출(접수) 시각**: 2026-10-23 20:38:16 UTC (한국 2026-10-24 05:38) (공시일: 2026-10-23)\n- **시차 및 기한**: **영업일 기준 2일 (기한 내)** / 보조(달력일 기준 2일)\n- **10b5-1 거래계획**: 미체크 (해당 없음)\n- **코드별 거래 요약**:\n  - 코드 `G` (증여, 서류 취득/처분 표시: D): **19주** (1건, 단가 미기재)\n- **Table I (일반 보유) 행별 거래 및 거래 후 보유 수량** (거래 후 보유 수량은 소유 형태(직접/간접)별·행별로 기재되며 임의로 합산하지 않습니다.):\n  - 행 1: 2026-10-21 | Class B Common Stock | 코드 `G` (증여, 표시 D) | 19주 (단가 미기재) | 거래 후 보유: **298주** (직접 보유(D)) [각주: F1]\n- **공식 원문**: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005)\n- **출처 및 수집 정보**: 접수번호 `0001728451-26-000005` | 수집 시각: 2026-11-13 01:58:43 UTC | is_fixture: False",
+      "footnote_block": "- **각주 처리 방식**: 코드 기반 원문 압축 (LLM 미사용 · 추론/해석 없음)\n- **[F1]** [증여 설명: 19주]\n- **[F2]** [분류 못 함 (원문 참조)]\n- **[F3]** [분류 못 함 (원문 참조)]\n- **[F4]** [분류 못 함 (원문 참조)]\n- **[F5]** [분류 못 함 (원문 참조)]\n<details>\n<summary>공식 영문 각주 원문 보기 (5건)</summary>\n\n```text\n[F1] On October 21st, the Reporting Person made charitable gifts totaling 19 shares of Class B Common stock.\n[F2] Each share of Class A Common Stock is convertible at any time at the option of the holder into 1,500 shares of Class B Common Stock.\n[F3] Family trusts established by the Reporting Person's spouse for the benefit of the Reporting Person's descendants own 17 shares of Class A Common Stock.\n[F4] Family trusts established by the Reporting Person for the benefit of the Reporting Person's descendants own 38 shares of Class A Common Stock.\n[F5] The non-profit corporation Jain Foundation, Inc. owns 50 shares of Class A Common Stock.\n```\n</details>\n- 공식 원문 전체 확인: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005)",
+      "fixed_scope_and_code_block": "- **적용 범위**: 임원·이사·10% 초과 보유자의 Form 4만 해당하며, 대부분의 13F 보유 종목 변화는 여기에 나타나지 않습니다.\n- **코드 기준**: 코드 `G`=증여 (참고: 코드 `P`/`S`만 공개시장 등 매수·매도이며, `A`/`D`/`G` 등은 서류의 취득/처분(A/D) 표시와 별개인 공식 거래 코드 설명입니다.)",
+      "rule_block_hana": "**하나 (규정 안내자)**: \"Form 4의 법정 기한은 2영업일이며, 이 제출은 2영업일 만에 접수되었습니다 (기한 내).\"",
+      "caution_block_sera": "**세라 (신중한 독자)**: \"이 서류는 거래 사실과 각주 외에 거래 이유나 향후 계획을 말해 주지 않으므로 추가 해석을 피해야 합니다.\"",
+      "dialogue_lua_yuna": "**루아 (호기심 막내)**: \"이번 공시의 코드 `G`는 일반 주식 매매와 어떻게 다르게 읽어야 하나요?\"\n\n**유나 (메인 진행자)**: \"답변드리면, 공식 코드 설명 기준 `G`는 '증여'을 뜻하며, 보고자 Jain Ajit(BERKSHIRE HATHAWAY INC 임원·이사)의 BERKSHIRE HATHAWAY INC(Class B Common Stock) 공시 사실만 정리해 두고 넘어가겠습니다.\""
+    },
+    "is_valid": true,
+    "validation_failures": [],
+    "markdown": "### BERKSHIRE HATHAWAY INC 관련 Form 4 (보고자: Jain Ajit · 이사, 임원(Vice Chairman), 거래 코드: G)\n\n#### 📊 공시 팩트 데이터 (Factual Block)\n- **추적 기관 역할**: BERKSHIRE HATHAWAY INC (CIK: 0001067983) -> **(b) 발행사(임직원 거래)**\n- **실제 보고자 및 관계**: Jain Ajit (이사, 임원(Vice Chairman))\n- **대상 발행사**: BERKSHIRE HATHAWAY INC (BRK.A)\n- **대상 증권 명칭**: Class B Common Stock\n- **공시 서식**: Form 4\n- **기준 거래일**: 2026-10-21\n- **제출(접수) 시각**: 2026-10-23 20:38:16 UTC (한국 2026-10-24 05:38) (공시일: 2026-10-23)\n- **시차 및 기한**: **영업일 기준 2일 (기한 내)** / 보조(달력일 기준 2일)\n- **10b5-1 거래계획**: 미체크 (해당 없음)\n- **코드별 거래 요약**:\n  - 코드 `G` (증여, 서류 취득/처분 표시: D): **19주** (1건, 단가 미기재)\n- **Table I (일반 보유) 행별 거래 및 거래 후 보유 수량** (거래 후 보유 수량은 소유 형태(직접/간접)별·행별로 기재되며 임의로 합산하지 않습니다.):\n  - 행 1: 2026-10-21 | Class B Common Stock | 코드 `G` (증여, 표시 D) | 19주 (단가 미기재) | 거래 후 보유: **298주** (직접 보유(D)) [각주: F1]\n- **공식 원문**: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005)\n- **출처 및 수집 정보**: 접수번호 `0001728451-26-000005` | 수집 시각: 2026-11-13 01:58:43 UTC | is_fixture: False\n\n#### 📝 서류 각주 (제출자 공식 설명)\n- **각주 처리 방식**: 코드 기반 원문 압축 (LLM 미사용 · 추론/해석 없음)\n- **[F1]** [증여 설명: 19주]\n- **[F2]** [분류 못 함 (원문 참조)]\n- **[F3]** [분류 못 함 (원문 참조)]\n- **[F4]** [분류 못 함 (원문 참조)]\n- **[F5]** [분류 못 함 (원문 참조)]\n<details>\n<summary>공식 영문 각주 원문 보기 (5건)</summary>\n\n```text\n[F1] On October 21st, the Reporting Person made charitable gifts totaling 19 shares of Class B Common stock.\n[F2] Each share of Class A Common Stock is convertible at any time at the option of the holder into 1,500 shares of Class B Common Stock.\n[F3] Family trusts established by the Reporting Person's spouse for the benefit of the Reporting Person's descendants own 17 shares of Class A Common Stock.\n[F4] Family trusts established by the Reporting Person for the benefit of the Reporting Person's descendants own 38 shares of Class A Common Stock.\n[F5] The non-profit corporation Jain Foundation, Inc. owns 50 shares of Class A Common Stock.\n```\n</details>\n- 공식 원문 전체 확인: [SEC EDGAR 원문 링크](https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005)\n\n#### 📌 제도 범위 및 코드 안내 (고정 블록)\n- **적용 범위**: 임원·이사·10% 초과 보유자의 Form 4만 해당하며, 대부분의 13F 보유 종목 변화는 여기에 나타나지 않습니다.\n- **코드 기준**: 코드 `G`=증여 (참고: 코드 `P`/`S`만 공개시장 등 매수·매도이며, `A`/`D`/`G` 등은 서류의 취득/처분(A/D) 표시와 별개인 공식 거래 코드 설명입니다.)\n\n#### 🎙️ 크루 브리핑\n**하나 (규정 안내자)**: \"Form 4의 법정 기한은 2영업일이며, 이 제출은 2영업일 만에 접수되었습니다 (기한 내).\"\n\n**세라 (신중한 독자)**: \"이 서류는 거래 사실과 각주 외에 거래 이유나 향후 계획을 말해 주지 않으므로 추가 해석을 피해야 합니다.\"\n\n**루아 (호기심 막내)**: \"이번 공시의 코드 `G`는 일반 주식 매매와 어떻게 다르게 읽어야 하나요?\"\n\n**유나 (메인 진행자)**: \"답변드리면, 공식 코드 설명 기준 `G`는 '증여'을 뜻하며, 보고자 Jain Ajit(BERKSHIRE HATHAWAY INC 임원·이사)의 BERKSHIRE HATHAWAY INC(Class B Common Stock) 공시 사실만 정리해 두고 넘어가겠습니다.\"\n\n> [!NOTE]\n> 본 카드는 SEC EDGAR 원본 Form 4 XML 데이터만 전달하며 투자 권유나 주가 예측이 아닙니다."
+  }
+]

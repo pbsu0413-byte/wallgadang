@@ -1,0 +1,976 @@
+{
+  "title": "13F 분기 공시 변화 상위 흐름 요약 전체 20개 기관 풀",
+  "selection_rule": "기존 보유 종목(NEW_TO_POOL·NEW_TO_VIEW 제외) 중 순변화((신규+증가) - 감소) 내림차순 -> 보유 기관 수 내림차순 -> CUSIP 오름차순 기준 상위 15개 항목 선정 (NOT_IN_LATEST_REPORT는 순변화에서 차감하지 않고 별도 집계)",
+  "new_to_pool_selection_rule": "이번 분기 13F 풀에 처음 나타난 CUSIP(NEW_TO_POOL) 중 풀 보유 기관 수 내림차순 -> 순변화 내림차순 -> CUSIP 오름차순 기준 상위 15개 별도 선정",
+  "new_to_pool_reason_note": "원인 미확인 — 신규 상장·분사·지주회사 재편·식별자 변경 등으로 처음 나타날 수 있으며 매수 결정과 무관할 수 있습니다.",
+  "comparable_managers_denominator": 20,
+  "unsubmitted_managers": [
+    "SCION ASSET MANAGEMENT, LLC"
+  ],
+  "total_universe_stocks_evaluated": 8925,
+  "excluded_flagged_stocks_count": 23,
+  "flagged_exclusion_reasons": {
+    "EVENT_UNVERIFIED": 5,
+    "CUSIP_SET_REPLACED": 16,
+    "SECURITY_CLASS_CHANGE_SUSPECTED": 2
+  },
+  "tied_stocks_outside_cut_count": 7,
+  "tied_stocks_outside_cut_cusips": [
+    "830830105",
+    "842873101",
+    "867224107",
+    "86800U302",
+    "871829107",
+    "925550105",
+    "949746101"
+  ],
+  "top_items": [
+    {
+      "cusip": "146869102",
+      "name_of_issuer": "CARVANA    CO",
+      "title_of_class": "CL A",
+      "net_flow_description": "20곳 중 증가 9곳 (신규 1, 증가 8), 감소 0곳, 이번 보고서 미포함 1곳",
+      "net_change_score": 9,
+      "current_holders_count": "20곳 중 9곳 보유",
+      "total_active_holders": 9,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 5,
+          "decreased": 0,
+          "not_in_report": 1
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "DUQUESNE FAMILY OFFICE LLC"
+      ],
+      "institutions_increased": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "COATUE MANAGEMENT LLC",
+        "LONE PINE CAPITAL LLC",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "TWO SIGMA INVESTMENTS, LP",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [
+        "D. E. SHAW & CO., INC."
+      ],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000919574-26-005478",
+        "0000919574-26-005485",
+        "0001037389-26-000059",
+        "0001103804-26-000006",
+        "0001104659-26-062472",
+        "0001104659-26-104387",
+        "0001167557-26-000226",
+        "0001273087-26-000007",
+        "0001536411-26-000006"
+      ],
+      "rank": 1,
+      "tied_count": 2,
+      "shown_tied_count": 2,
+      "rank_label": "순변화 +9 (공동 1위, 총 2개 중 2개 표시)"
+    },
+    {
+      "cusip": "934423104",
+      "name_of_issuer": "WARNER   BROS    DISCOVERY     INC",
+      "title_of_class": "COM SER A",
+      "net_flow_description": "20곳 중 증가 9곳 (신규 3, 증가 6), 감소 0곳, 이번 보고서 미포함 1곳",
+      "net_change_score": 9,
+      "current_holders_count": "20곳 중 9곳 보유",
+      "total_active_holders": 9,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 3,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 6,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 1
+        }
+      },
+      "institutions_new": [
+        "GREENLIGHT CAPITAL INC",
+        "THIRD POINT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_increased": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [
+        "BRIDGEWATER ASSOCIATES, LP"
+      ],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000902664-26-003507",
+        "0001037389-26-000059",
+        "0001040273-26-000003",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001167557-26-000226",
+        "0001172661-26-003786",
+        "0001273087-26-000007",
+        "0001350694-26-000002"
+      ],
+      "rank": 1,
+      "tied_count": 2,
+      "shown_tied_count": 2,
+      "rank_label": "순변화 +9 (공동 1위, 총 2개 중 2개 표시)"
+    },
+    {
+      "cusip": "G7997R103",
+      "name_of_issuer": "SEAGATE   TECHNOLOGY     HLDNGS     PL",
+      "title_of_class": "ORD SHS",
+      "net_flow_description": "20곳 중 증가 9곳 (신규 3, 증가 6), 감소 1곳, 이번 보고서 미포함 0곳",
+      "net_change_score": 8,
+      "current_holders_count": "20곳 중 10곳 보유",
+      "total_active_holders": 10,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 5,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 1,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "BAILLIE GIFFORD & CO",
+        "LONE PINE CAPITAL LLC",
+        "TIGER GLOBAL MANAGEMENT LLC"
+      ],
+      "institutions_increased": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "DUQUESNE FAMILY OFFICE LLC",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_decreased": [
+        "BRIDGEWATER ASSOCIATES, LP"
+      ],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000919574-26-005427",
+        "0000919574-26-005485",
+        "0001037389-26-000059",
+        "0001088875-26-000057",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001167557-26-000226",
+        "0001273087-26-000007",
+        "0001350694-26-000003",
+        "0001536411-26-000006"
+      ],
+      "rank": 3,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "3위"
+    },
+    {
+      "cusip": "42806J700",
+      "name_of_issuer": "HERTZ   GLOBAL     HLDGS      INC",
+      "title_of_class": "COM NEW",
+      "net_flow_description": "20곳 중 증가 7곳 (신규 1, 증가 6), 감소 0곳, 이번 보고서 미포함 0곳",
+      "net_change_score": 7,
+      "current_holders_count": "20곳 중 9곳 보유",
+      "total_active_holders": 9,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 5,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "institutions_increased": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "BRIDGEWATER ASSOCIATES, LP",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000902664-26-003507",
+        "0000919574-26-005478",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001167557-26-000226",
+        "0001172661-26-003790",
+        "0001273087-26-000007",
+        "0001350694-26-000003"
+      ],
+      "rank": 4,
+      "tied_count": 19,
+      "shown_tied_count": 12,
+      "rank_label": "순변화 +7 (공동 4위, 총 19개 중 12개 표시: 보유 기관 수·CUSIP 순)"
+    },
+    {
+      "cusip": "595017104",
+      "name_of_issuer": "MICROCHIP  TECHNOLOGY        INC.",
+      "title_of_class": "COM",
+      "net_flow_description": "20곳 중 증가 7곳 (신규 2, 증가 5), 감소 0곳, 이번 보고서 미포함 0곳",
+      "net_change_score": 7,
+      "current_holders_count": "20곳 중 8곳 보유",
+      "total_active_holders": 8,
+      "is_new_to_pool": false,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 5,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "D. E. SHAW & CO., INC.",
+        "SOROS FUND MANAGEMENT LLC"
+      ],
+      "institutions_increased": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "BRIDGEWATER ASSOCIATES, LP",
+        "CITADEL ADVISORS LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000902664-26-003507",
+        "0001037389-26-000059",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001167557-26-000226",
+        "0001273087-26-000007",
+        "0001350694-26-000003"
+      ],
+      "rank": 4,
+      "tied_count": 19,
+      "shown_tied_count": 12,
+      "rank_label": "순변화 +7 (공동 4위, 총 19개 중 12개 표시: 보유 기관 수·CUSIP 순)"
+    }
+  ],
+  "new_to_pool_tied_outside_cut_count": 10,
+  "new_to_pool_tied_outside_cut_cusips": [
+    "533714101",
+    "55658T105",
+    "675222400",
+    "74768A104",
+    "89472Y107",
+    "98386P102",
+    "98585C100",
+    "G2R11M108",
+    "G3303U112",
+    "G9723Y105"
+  ],
+  "new_to_pool_items": [
+    {
+      "cusip": "84615Q103",
+      "name_of_issuer": "SPACE  EXPLORATION        TECHN   CORP",
+      "title_of_class": "CLASS A COM STK",
+      "net_flow_description": "20곳 중 증가 11곳 (신규 11, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 11,
+      "current_holders_count": "20곳 중 11곳 보유",
+      "total_active_holders": 11,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 6,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 1,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "APPALOOSA LP",
+        "BAILLIE GIFFORD & CO",
+        "BRIDGEWATER ASSOCIATES, LP",
+        "CITADEL ADVISORS LLC",
+        "COATUE MANAGEMENT LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "THIRD POINT LLC",
+        "TIGER GLOBAL MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000919574-26-005427",
+        "0000919574-26-005478",
+        "0001040273-26-000003",
+        "0001088875-26-000057",
+        "0001103804-26-000006",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001273087-26-000007",
+        "0001350694-26-000003",
+        "0001656456-26-000003"
+      ],
+      "rank": 1,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "1위"
+    },
+    {
+      "cusip": "G9600F104",
+      "name_of_issuer": "VERSIGENT     PLC",
+      "title_of_class": "ORDINARY SHARES",
+      "net_flow_description": "20곳 중 증가 8곳 (신규 8, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 8,
+      "current_holders_count": "20곳 중 8곳 보유",
+      "total_active_holders": 8,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 2,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 6,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "GREENLIGHT CAPITAL INC",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000902664-26-003507",
+        "0001037389-26-000059",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001167557-26-000226",
+        "0001172661-26-003786",
+        "0001273087-26-000007"
+      ],
+      "rank": 2,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "2위"
+    },
+    {
+      "cusip": "15675D103",
+      "name_of_issuer": "CEREBRAS  SYSTEMS     INC",
+      "title_of_class": "COM CL A",
+      "net_flow_description": "20곳 중 증가 7곳 (신규 7, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 7,
+      "current_holders_count": "20곳 중 7곳 보유",
+      "total_active_holders": 7,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 3,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "BAILLIE GIFFORD & CO",
+        "CITADEL ADVISORS LLC",
+        "COATUE MANAGEMENT LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TIGER GLOBAL MANAGEMENT LLC"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000902664-26-003507",
+        "0000919574-26-005427",
+        "0000919574-26-005478",
+        "0001088875-26-000057",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001273087-26-000007"
+      ],
+      "rank": 3,
+      "tied_count": 1,
+      "shown_tied_count": 1,
+      "rank_label": "3위"
+    },
+    {
+      "cusip": "02079K602",
+      "name_of_issuer": "ALPHABET     INC",
+      "title_of_class": "DEP SHS RP1/20 B",
+      "net_flow_description": "20곳 중 증가 6곳 (신규 6, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 6,
+      "current_holders_count": "20곳 중 6곳 보유",
+      "total_active_holders": 6,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 2,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "THIRD POINT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000902664-26-003507",
+        "0001040273-26-000003",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001273087-26-000007"
+      ],
+      "rank": 4,
+      "tied_count": 3,
+      "shown_tied_count": 3,
+      "rank_label": "공동 4위 (총 3개 중 3개 표시)",
+      "soft_similar_prev_cusip": {
+        "old_cusip": "02079K305",
+        "old_name": "ALPHABET INC",
+        "institutions_count": 6,
+        "candidates": [
+          {
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "prev_holders_count": 16,
+            "institutions_count": 6,
+            "details": [
+              {
+                "institution": "CITADEL ADVISORS LLC",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 2840082.0,
+                "new_shares": 3550000.0,
+                "ratio": 1.25,
+                "similarity": 1.0
+              },
+              {
+                "institution": "D. E. SHAW & CO., INC.",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 6860269.0,
+                "new_shares": 9855000.0,
+                "ratio": 1.4365,
+                "similarity": 1.0
+              },
+              {
+                "institution": "MILLENNIUM MANAGEMENT LLC",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET     INC",
+                "old_title_of_class": "CAP       STK  CL  A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 1663187.0,
+                "new_shares": 1750000.0,
+                "ratio": 1.0522,
+                "similarity": 1.0
+              },
+              {
+                "institution": "SOROS FUND MANAGEMENT LLC",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 573929.0,
+                "new_shares": 1200000.0,
+                "ratio": 2.0909,
+                "similarity": 1.0
+              },
+              {
+                "institution": "THIRD POINT LLC",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 175000.0,
+                "new_shares": 200000.0,
+                "ratio": 1.1429,
+                "similarity": 1.0
+              },
+              {
+                "institution": "TWO SIGMA INVESTMENTS, LP",
+                "old_cusip": "02079K305",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL A",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "보통주",
+                "new_category": "보통주",
+                "old_shares": 4431628.0,
+                "new_shares": 3081123.0,
+                "ratio": 0.6953,
+                "similarity": 1.0
+              }
+            ]
+          },
+          {
+            "old_cusip": "02079K107",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL C",
+            "prev_holders_count": 11,
+            "institutions_count": 3,
+            "details": [
+              {
+                "institution": "CITADEL ADVISORS LLC",
+                "old_cusip": "02079K107",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL C",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "기타",
+                "new_category": "보통주",
+                "old_shares": 2404070.0,
+                "new_shares": 3550000.0,
+                "ratio": 1.4767,
+                "similarity": 1.0
+              },
+              {
+                "institution": "D. E. SHAW & CO., INC.",
+                "old_cusip": "02079K107",
+                "old_name": "ALPHABET INC",
+                "old_title_of_class": "CAP STK CL C",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "기타",
+                "new_category": "보통주",
+                "old_shares": 4987835.0,
+                "new_shares": 9855000.0,
+                "ratio": 1.9758,
+                "similarity": 1.0
+              },
+              {
+                "institution": "MILLENNIUM MANAGEMENT LLC",
+                "old_cusip": "02079K107",
+                "old_name": "ALPHABET     INC",
+                "old_title_of_class": "CAP       STK  CL  C",
+                "new_title_of_class": "DEP SHS RP1/20 B",
+                "old_category": "기타",
+                "new_category": "보통주",
+                "old_shares": 1781986.0,
+                "new_shares": 1750000.0,
+                "ratio": 0.9821,
+                "similarity": 1.0
+              }
+            ]
+          }
+        ],
+        "note": "이름이 비슷한 이전 분기 CUSIP 후보: 02079K305 (ALPHABET INC · CAP STK CL A, 전 분기 이 후보 보유 16곳 중 6곳이 신 CUSIP 신규 편입); 02079K107 (ALPHABET INC · CAP STK CL C, 전 분기 이 후보 보유 11곳 중 3곳이 신 CUSIP 신규 편입) [증권 종류 다름: 구 CAP STK CL C, 신 DEP SHS RP1/20 B] (식별자 변경·재편 가능, 원인 미확인)",
+        "details": [
+          {
+            "institution": "CITADEL ADVISORS LLC",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 2840082.0,
+            "new_shares": 3550000.0,
+            "ratio": 1.25,
+            "similarity": 1.0
+          },
+          {
+            "institution": "D. E. SHAW & CO., INC.",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 6860269.0,
+            "new_shares": 9855000.0,
+            "ratio": 1.4365,
+            "similarity": 1.0
+          },
+          {
+            "institution": "MILLENNIUM MANAGEMENT LLC",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET     INC",
+            "old_title_of_class": "CAP       STK  CL  A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 1663187.0,
+            "new_shares": 1750000.0,
+            "ratio": 1.0522,
+            "similarity": 1.0
+          },
+          {
+            "institution": "SOROS FUND MANAGEMENT LLC",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 573929.0,
+            "new_shares": 1200000.0,
+            "ratio": 2.0909,
+            "similarity": 1.0
+          },
+          {
+            "institution": "THIRD POINT LLC",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 175000.0,
+            "new_shares": 200000.0,
+            "ratio": 1.1429,
+            "similarity": 1.0
+          },
+          {
+            "institution": "TWO SIGMA INVESTMENTS, LP",
+            "old_cusip": "02079K305",
+            "old_name": "ALPHABET INC",
+            "old_title_of_class": "CAP STK CL A",
+            "new_title_of_class": "DEP SHS RP1/20 B",
+            "old_category": "보통주",
+            "new_category": "보통주",
+            "old_shares": 4431628.0,
+            "new_shares": 3081123.0,
+            "ratio": 0.6953,
+            "similarity": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "cusip": "31556C106",
+      "name_of_issuer": "FERVO    ENERGY  CO",
+      "title_of_class": "CL A COM",
+      "net_flow_description": "20곳 중 증가 6곳 (신규 6, 증가 0), 감소 0곳, 이번 보고서 미포함 0곳 [NEW_TO_POOL: 이전 분기 풀 보유 0곳 · 원인 미확인]",
+      "net_change_score": 6,
+      "current_holders_count": "20곳 중 6곳 보유",
+      "total_active_holders": 6,
+      "is_new_to_pool": true,
+      "is_new_to_view": false,
+      "other_view_prev_holders_count": 0,
+      "by_manager_type": {
+        "액티브": {
+          "increased": 2,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "멀티전략·퀀트": {
+          "increased": 4,
+          "decreased": 0,
+          "not_in_report": 0
+        },
+        "기타": {
+          "increased": 0,
+          "decreased": 0,
+          "not_in_report": 0
+        }
+      },
+      "institutions_new": [
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_increased": [],
+      "institutions_decreased": [],
+      "institutions_not_in_report": [],
+      "source_accessions": [
+        "0000899140-26-000855",
+        "0000902664-26-003507",
+        "0001103804-26-000006",
+        "0001104659-26-097217",
+        "0001104659-26-104387",
+        "0001273087-26-000007"
+      ],
+      "rank": 4,
+      "tied_count": 3,
+      "shown_tied_count": 3,
+      "rank_label": "공동 4위 (총 3개 중 3개 표시)"
+    }
+  ],
+  "new_to_view_tied_outside_cut_count": 0,
+  "new_to_view_tied_outside_cut_cusips": [],
+  "new_to_view_items": [],
+  "cusip_change_suspect_items": [
+    {
+      "cusip": "143658300",
+      "name_of_issuer": "CARNIVAL   CORP",
+      "title_of_class": "COMMON STOCK",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 0,
+      "institutions_new": [],
+      "institutions_not_in_report": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "TWO SIGMA INVESTMENTS, LP",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "old_cusip": "143658300",
+      "new_cusip": "G2004J103",
+      "prev_holders_count": 7,
+      "overlap_institutions": 7,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "438516106",
+      "name_of_issuer": "HONEYWELL     INTL   INC",
+      "title_of_class": "COM",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 0,
+      "institutions_new": [],
+      "institutions_not_in_report": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "old_cusip": "438516106",
+      "new_cusip": "438516205",
+      "prev_holders_count": 7,
+      "overlap_institutions": 6,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "G2004J103",
+      "name_of_issuer": "CARNIVAL     CORP  LTD",
+      "title_of_class": "COMMON SHARES",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 7,
+      "institutions_new": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "RENAISSANCE TECHNOLOGIES LLC",
+        "TWO SIGMA INVESTMENTS, LP",
+        "VIKING GLOBAL INVESTORS LP"
+      ],
+      "institutions_not_in_report": [],
+      "old_cusip": "143658300",
+      "new_cusip": "G2004J103",
+      "prev_holders_count": 7,
+      "overlap_institutions": 7,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "26614N102",
+      "name_of_issuer": "DUPONT  DE    NEMOURS      INC",
+      "title_of_class": "COM",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 0,
+      "institutions_new": [],
+      "institutions_not_in_report": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "old_cusip": "26614N102",
+      "new_cusip": "26614N201",
+      "prev_holders_count": 6,
+      "overlap_institutions": 5,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    },
+    {
+      "cusip": "438516205",
+      "name_of_issuer": "HONEYWELL  INTL   INC",
+      "title_of_class": "COM",
+      "event_flag": "CUSIP_SET_REPLACED",
+      "total_active_holders": 6,
+      "institutions_new": [
+        "AQR CAPITAL MANAGEMENT LLC",
+        "CITADEL ADVISORS LLC",
+        "D. E. SHAW & CO., INC.",
+        "MILLENNIUM MANAGEMENT LLC",
+        "SOROS FUND MANAGEMENT LLC",
+        "TWO SIGMA INVESTMENTS, LP"
+      ],
+      "institutions_not_in_report": [],
+      "old_cusip": "438516106",
+      "new_cusip": "438516205",
+      "prev_holders_count": 7,
+      "overlap_institutions": 6,
+      "display_label": "식별자 집합 교체 의심 (원인 미단정)"
+    }
+  ],
+  "limitations_and_disclaimers": [
+    "본 요약의 비교 대상 기관 수는 총 20곳입니다.",
+    "13F 공시는 분기 종료 후 최대 45일의 시차가 있어 현재 보유 상황과 다를 수 있습니다.",
+    "주식 수 변동에는 단순 매매 외에도 포트폴리오 리밸런싱, 유상증자, 전환권 행사 등이 포함될 수 있습니다.",
+    "보유 종료, 보고 기준 미달, 식별자 변경 등 여러 이유로 이번 보고서에 없을 수 있습니다."
+  ],
+  "period_of_report": "2026-06-30",
+  "collected_at_kst": "2026-11-24 09:52:26 KST",
+  "collected_at_et": "2026-11-23 19:52:26 ET",
+  "nt_only_managers": [],
+  "nt_only_details": {},
+  "nt_only_count": 0,
+  "data_error_managers": [],
+  "data_error_count": 0,
+  "unsubmitted_count": 1,
+  "submitted_hr_count": 20,
+  "amendment_notes": [
+    "CITADEL ADVISORS LLC: 정정본(전체 대체형, 2026-09-02 제출) 반영",
+    "PERSHING SQUARE CAPITAL MANAGEMENT, L.P.: 정정본(신규 보유 추가형, 2026-11-16 제출) 반영"
+  ]
+}

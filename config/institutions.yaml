@@ -1,0 +1,170 @@
+selection_rule:
+  min_consecutive_quarters: 40
+  description: 사후 성과가 아닌 사전 공시된 역사적 운용자산 및 공시 연속성 기준으로 고정
+# person_info 스키마: person_name, relation, source_url, verified_by, verified_at, status (unverified|verified)
+# status가 verified인 항목만 화면에 보조 표기하며, 기본값은 모두 unverified입니다.
+manager_type_criteria:
+  description: >
+    사후 투자 성과(Alpha)나 13F 보유 종목 수와 무관하게, SEC IAPD(Investment Adviser Public Disclosure)에 등록된
+    각 기관의 법정 투자설명서인 Form ADV Part 2A Brochure Item 8(분석 방법 및 투자 전략)의 공식 공시 기술을
+    독립적 외부 근거로 삼아 객관적으로 분류함.
+  types:
+    액티브:
+      definition: 기업 펀더멘털 분석, 가치투자, 행동주의, 집중 포트폴리오를 구사하는 롱/숏 및 롱바이어스 운용사
+      source: SEC Form ADV Part 2A Item 8 (Methods of Analysis, Investment Strategies)
+    멀티전략·퀀트:
+      definition: 통계적 차익거래, 정량적 수학·물리학 팩터 모델링, 다중 독립 포트폴리오 매니저(Pod) 플랫폼 및 대규모 파생상품(옵션/선물) 차익거래를 구사하는 운용사
+      source: SEC Form ADV Part 2A Item 8 및 Item 4 전략 기술서
+    기타:
+      definition: 글로벌 거시 경제 지표 기반 시스템 자산배분(올웨더, 퓨어알파) 운용사
+      source: SEC Form ADV Part 2A 전략 기술서
+institutions:
+- name: BERKSHIRE HATHAWAY INC
+  ciks:
+  - cik: 0001067983
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 워런 버핏의 장기 가치투자 펀더멘털 운용사
+- name: BRIDGEWATER ASSOCIATES, LP
+  ciks:
+  - cik: 0001350694
+    note: Primary entity
+  manager_type: 기타
+  type_description: 레이 달리오의 올웨더/퓨어알파 글로벌 매크로 시스템 운용사
+- name: SCION ASSET MANAGEMENT, LLC
+  ciks:
+  - cik: 0001649339
+    note: Primary entity (2026 filings absent in EDGAR)
+  manager_type: 액티브
+  type_description: 마이클 버리의 역발상 딥밸류 액티브 펀드
+- name: RENAISSANCE TECHNOLOGIES LLC
+  ciks:
+  - cik: 0001037389
+    note: Primary entity
+  manager_type: 멀티전략·퀀트
+  type_description: 짐 시몬스의 수학적 통계 차익거래 퀀트 운용사
+- name: TWO SIGMA INVESTMENTS, LP
+  ciks:
+  - cik: 0001179392
+    note: Primary entity
+  manager_type: 멀티전략·퀀트
+  type_description: 통계적 차익거래 및 알고리즘 퀀트/마켓메이킹
+- name: CITADEL ADVISORS LLC
+  ciks:
+  - cik: '0001423053'
+    note: Primary entity
+  manager_type: 멀티전략·퀀트
+  type_description: 켄 그리핀의 고빈도 헤지 및 멀티전략 퀀트 운용사
+- name: MILLENNIUM MANAGEMENT LLC
+  ciks:
+  - cik: 0001273087
+    note: Primary entity
+  manager_type: 멀티전략·퀀트
+  type_description: 이즈라엘 잉글랜더의 멀티매니저 시장중립 플랫폼
+- name: D. E. SHAW & CO., INC.
+  ciks:
+  - cik: 0001009207
+    note: Primary entity
+  manager_type: 멀티전략·퀀트
+  type_description: 정량적 퀀트 모델링 및 멀티에셋 시장중립 플랫폼
+- name: AQR CAPITAL MANAGEMENT LLC
+  ciks:
+  - cik: '0001167557'
+    note: Primary entity
+  manager_type: 멀티전략·퀀트
+  type_description: 클리프 애스니스의 팩터 기반 퀀트 멀티전략 운용사
+- name: TIGER GLOBAL MANAGEMENT LLC
+  ciks:
+  - cik: 0001167483
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 테크/성장주 중심의 펀더멘털 액티브 펀드
+- name: COATUE MANAGEMENT LLC
+  ciks:
+  - cik: '0001135730'
+    note: Active 13F filing entity
+  - cik: '0001167566'
+    note: Former CIK config error (Lee Gordon F)
+  manager_type: 액티브
+  type_description: 테크/미디어/통신 중심 액티브 성장주 펀드
+- name: PERSHING SQUARE CAPITAL MANAGEMENT, L.P.
+  ciks:
+  - cik: '0001336528'
+    note: 13F-NT 제출 법인 (접수번호 0001172661-26-005462)
+  - cik: '0002026053'
+    note: 13F-HR 포함 제출 법인 (PERSHING SQUARE INC., 접수번호 0001172661-26-005427)
+  grouping_rationale: "13F-NT(0001336528, 접수번호 0001172661-26-005462)는 보유 내역이 0002026053의 13F-HR(접수번호 0001172661-26-005427)에 포함된다고 통지함 (포함 운용사 목록 근거)"
+  manager_type: 액티브
+- name: APPALOOSA LP
+  ciks:
+  - cik: '0001656456'
+    note: Active 13F filing entity since 2016
+  - cik: 0001006438
+    note: Predecessor entity closed in 2016
+  manager_type: 액티브
+  type_description: 데이비드 테퍼의 거시/가치 중심 액티브 펀드
+- name: THIRD POINT LLC
+  ciks:
+  - cik: '0001040273'
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 댄 로브의 이벤트 드리븐 및 행동주의 액티브 펀드
+- name: BAILLIE GIFFORD & CO
+  ciks:
+  - cik: 0001088875
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 스코틀랜드 기반 초장기 펀더멘털 성장주 액티브 운용사
+- name: SOROS FUND MANAGEMENT LLC
+  ciks:
+  - cik: 0001029160
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 조지 소로스의 글로벌 매크로 액티브 펀드
+- name: GREENLIGHT CAPITAL INC
+  ciks:
+  - cik: 0001079114
+    note: Greenlight Capital Inc (through 2024Q1)
+  - cik: 0001489933
+    note: DME Capital Management, LP (active filer 2024Q2~2026Q2)
+  manager_type: 액티브
+  type_description: 데이비드 아인혼의 롱숏 가치투자 액티브 펀드
+- name: BAKER BROS. ADVISORS LP
+  ciks:
+  - cik: 0001263508
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 바이오/헬스케어 전문 장기 집중 투자 액티브 펀드
+- name: DUQUESNE FAMILY OFFICE LLC
+  ciks:
+  - cik: '0001536411'
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 스탠리 드러켄밀러의 글로벌 매크로 액티브 패밀리오피스
+  value_unit: thousands
+  value_multiplier: 1000
+- name: VIKING GLOBAL INVESTORS LP
+  ciks:
+  - cik: 0001103804
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 리서치 집약형 롱숏 펀더멘털 액티브 펀드
+- name: LONE PINE CAPITAL LLC
+  ciks:
+  - cik: '0001061165'
+    note: Primary entity
+  manager_type: 액티브
+  type_description: 타이거 컵 롱숏 펀더멘털 성장주 액티브 펀드
+quarters_back: 40
+rate_limit_per_sec: 5
+cache_dir: data/raw
+output_file: data/processed/dataset.parquet
+quality_gate:
+  min_value_coverage: 0.9
+  min_quarterly_value_coverage: 0.8
+  max_price_missing_rate: 0.05
+  min_sample_count: 1000
+  min_institution_count: 20
+benchmark:
+  ticker: SPY
+  return_type: TOTAL_RETURN

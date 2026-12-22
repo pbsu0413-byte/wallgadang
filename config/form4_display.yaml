@@ -1,0 +1,17 @@
+version: "1.0.0"
+description: "Phase 16: Form 4 속보 트랙 섹션 표시, 대사 중복 상한 및 각주 요약 설정"
+
+display:
+  # 역할 (b) 추적 기관이 발행사로만 나오는 임직원 개인 거래는 기본 비표시 (별도 섹션 분리)
+  show_issuer_insider_trades: false
+
+  # 시장 거래 속보로 분류되는 거래 코드 (P: 공개시장 등 매수, S: 공개시장 등 매도)
+  breaking_market_codes:
+    - "P"
+    - "S"
+
+dialogue_quality:
+  # 사실 칸(Fact Block)과 대사(Dialogue) 간 문장/토큰 중복 비율 상한
+  max_fact_dialogue_overlap_ratio: 0.60
+  # 질문(루아)과 답변(하나/유나) 짝 검증 필수 여부
+  require_qa_pairing: true

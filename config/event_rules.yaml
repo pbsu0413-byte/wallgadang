@@ -1,0 +1,32 @@
+version: "1.0.0"
+description: "기업 이벤트 보호 및 합계 대조 허용 오차 정책 설정"
+
+# 1. 기업 분할(SPLIT_SUSPECTED) 규칙 설정
+split_suspected_rule:
+  # 허용 오차 이력: 5% (Phase 9) -> 3% (Phase 10) -> 0.5% (Phase 12 강화)
+  ratio_tolerance: 0.005  # 0.5% 이하 (정수비 ±0.5% 이내)
+  min_holding_institutions_ratio: 0.80  # 두 분기 모두 보유한 기관의 80% 이상이 동일 정수비로 변동해야 함
+  min_institutions_count: 2  # 최소 2개 이상 기관
+
+# 2. 미확인 단일 기관 이벤트(EVENT_UNVERIFIED) 규칙 설정
+event_unverified_rule:
+  ratio_tolerance: 0.001  # 0.1% 이하
+  exact_holder_count: 1  # 풀 전체에서 오직 1개 기관만 보유
+
+# 3. CUSIP 변경 의심(CUSIP_CHANGE_SUSPECTED) 규칙 설정
+cusip_change_rule:
+  name_similarity_threshold: 0.85
+  shares_diff_tolerance: 0.02  # ±2%
+
+# 4. 풀 단위 CUSIP 이동(CUSIP_MIGRATION_SUSPECTED) 규칙 설정
+cusip_migration_rule:
+  shares_diff_tolerance: 0.02  # ±2%
+  matching_mode: "greedy_1_to_1"
+
+# 5. SEC EDGAR 요약 합계(tableValueTotal) 대조 허용 오차 정책
+summary_reconciliation_policy:
+  # 절대 금액 허용 오차: $10 (과거 2023년 이전 천달러 단위 변환 및 반올림 오차 허용)
+  # Duquesne의 -$4 차이는 이 절대 오차 범위($10 이내)에 완벽히 부합함
+  absolute_tolerance_usd: 10.0
+  # 상대 비율 허용 오차: 0.0001% (1ppm)
+  relative_tolerance_ratio: 0.000001
