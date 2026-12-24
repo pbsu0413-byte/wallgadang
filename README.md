@@ -1,4 +1,11 @@
-# 공시 기반 기관 지분 변화 사실 브리핑 시스템
+# 월가당 (Wallgadang) — SEC 13F · Form 4 공시 팩트 브리핑
+
+> **유나·세라·루아·하나가 전하는 미국 기관·내부자 지분 변동 소식**  
+> Live Site: https://wallgadang.pages.dev/
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 ## 프로젝트 개요
 SEC EDGAR에 공시되는 공식 서류를 결정론적으로 수집·정제하여, 투자 권유나 주가 예측 없이 **객관적 지분 변화 사실(Fact)**만을 전달하는 2-Track 파이프라인입니다.
